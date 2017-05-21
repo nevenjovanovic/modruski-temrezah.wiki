@@ -55,7 +55,7 @@ Rukopisi:
 + Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248)
 + Venecija, Marc. Lat. cl. XIV, 265 (4501), 143? (Kristeller 269)
 + Vatikan, Vat. lat. 8750, 213-219 (Kristeller 385-6)
-+ Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., I.B.6. - [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
++ Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., I.B.6. - cc. 32r-54r; [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
 + Olomouc
 
 
