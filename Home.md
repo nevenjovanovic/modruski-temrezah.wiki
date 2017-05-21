@@ -30,3 +30,8 @@
 4. Retorički komentar
 5. Tekstualni komentar
 6. Stvarni komentar
+
+### O Nikoli Modruškom
+
+[Biografska skica](Life.md) (engleski)
+
