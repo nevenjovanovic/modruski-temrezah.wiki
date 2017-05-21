@@ -10,16 +10,16 @@
 
 ### Govor za Pietra Riarija
 
-1. Temeljna verzija (arhivska)
-2. Osnovni tekst segmentiran u rečenice, riječi i interpunkciju
-3. Osnovni tekst s oznakama imena (ljudi i mjesta) i referencija (na ljude i mjesta)
-4. Osnovni tekst s oznakama citata i parafraza drugih tekstova
+1. Temeljna verzija (arhivska): [nikolamodr01.croala1394919.croala-lat1.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat1.xml)
+2. Osnovni tekst segmentiran u rečenice, riječi i interpunkciju: [nikolamodr01.croala1394919.croala-lat2w.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat2w.xml)
+3. Osnovni tekst s oznakama imena (ljudi i mjesta) i referencija (na ljude i mjesta): [nikolamodr01.croala1394919.croala-lat2loci.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat2loci.xml)
+4. Osnovni tekst s oznakama citata i parafraza drugih tekstova: [nikolamodr01.croala1394919.croala-lat1.quote.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat1.quote.xml)
 5. Osnovni tekst s oznakama priređivačkih zahvata
-6. Tekst u izdanju 1, Rim, In domo Antonii et Raphaelis de Vulterris, (1474) (povezan s digitalnim faksimilom); [digitalni faksimil u izdanju Württembergische Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/bsz348289790)
+6. Tekst u izdanju 1, Rim, In domo Antonii et Raphaelis de Vulterris, (1474): [nikolamodr01.croala1394919.croala-lat4.vulterris.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat4.vulterris.xml) (bit će povezan s digitalnim faksimilom); [digitalni faksimil u izdanju Württembergische Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/bsz348289790)
 7. Tekst u izdanju 2, Rim, Johannes Gensberg, (1474); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063779-4)
 8. Tekst u izdanju 3, Rostock, Fratres Domus Horti Viridis ad S. Michaelem, 1476; [bibliografski zapis na GW](http://gesamtkatalogderwiegendrucke.de/docs/M26712.htm)
 8. Tekst u izdanju 4, Padova, Matthaeus Cerdonis, 30 Aug. 1482; [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00067886-4)
-9. Tekst u izdanju 5, Rim, S. Plannck, 1482 (djelovao 1481-1487); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
+9. Tekst u izdanju 5, Rim, S. Plannck, 1482 (djelovao 1481-1487): [nikolamodr01.croala1394919.croala-lat3.plannck.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat3.plannck.xml); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
 10. Tekst u izdanju 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063784-8)
 13. Hrvatski prijevod
 
