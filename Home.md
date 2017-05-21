@@ -18,8 +18,8 @@
 6. Tekst u izdanju 1, Rim, In domo Antonii et Raphaelis de Vulterris, (1474): [nikolamodr01.croala1394919.croala-lat4.vulterris.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat4.vulterris.xml) (bit će povezan s digitalnim faksimilom); [digitalni faksimil u izdanju Württembergische Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/bsz348289790)
 7. Tekst u izdanju 2, Rim, Johannes Gensberg, (1474); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063779-4)
 8. Tekst u izdanju 3, Rostock, Fratres Domus Horti Viridis ad S. Michaelem, 1476; [bibliografski zapis na GW](http://gesamtkatalogderwiegendrucke.de/docs/M26712.htm)
-8. Tekst u izdanju 4, Padova, Matthaeus Cerdonis, 30 Aug. 1482; [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00067886-4)
-9. Tekst u izdanju 5, Rim, S. Plannck, 1482 (djelovao 1481-1487): [nikolamodr01.croala1394919.croala-lat3.plannck.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat3.plannck.xml); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
+8. Tekst u izdanju 4, Padova, [Matthaeus Cerdonis](http://www.treccani.it/enciclopedia/matteo-cerdonis_(Dizionario-Biografico)/), 30 Aug. 1482; [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00067886-4)
+9. Tekst u izdanju 5, Rim, [S. Plannck](http://www.treccani.it/enciclopedia/stephan-plannck_(Dizionario-Biografico)), 1482 (djelovao 1481-1487): [nikolamodr01.croala1394919.croala-lat3.plannck.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat3.plannck.xml); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
 10. Tekst u izdanju 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063784-8)
 13. Hrvatski prijevod
 
@@ -45,6 +45,14 @@ Prezentacija na Colloquia Maruliana XXVI (2016): [Toward a critical edition. Nic
 Pietro Riario, [biografska skica](Riario.md) (engleski)
 
 ### Izdanja Nikolina govora
+
+Tiskana izdanja (v. gore)
+
+Rukopisi:
+
++ [Clm 461](http://webserver.erwin-rauner.de/halm/vsignatur2.asp?vsignatur=461), München
++ Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., I.B.6. - [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
+
 
 ## Poveznice
 
