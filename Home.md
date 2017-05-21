@@ -15,11 +15,12 @@
 3. Osnovni tekst s oznakama imena (ljudi i mjesta) i referencija (na ljude i mjesta)
 4. Osnovni tekst s oznakama citata i parafraza drugih tekstova
 5. Osnovni tekst s oznakama priređivačkih zahvata
-6. Tekst u izdanju 1, R. de Vulterris, 1474 (povezan s digitalnim faksimilom)
-7. Tekst u izdanju 2
-8. Tekst u izdanju 3
-9. Tekst u izdanju 4
-10. Tekst u izdanju 5, Rim, S. Plannck, 1482
+6. Tekst u izdanju 1, Rim, In domo Antonii et Raphaelis de Vulterris, (1474) (povezan s digitalnim faksimilom); [digitalni faksimil u izdanju Württembergische Landesbibliothek Stuttgart](http://digital.wlb-stuttgart.de/purl/bsz348289790)
+7. Tekst u izdanju 2, Rim, Johannes Gensberg, (1474); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063779-4)
+8. Tekst u izdanju 3, Rostock, Fratres Domus Horti Viridis ad S. Michaelem, 1476; [bibliografski zapis na GW](http://gesamtkatalogderwiegendrucke.de/docs/M26712.htm)
+8. Tekst u izdanju 4, Padova, Matthaeus Cerdonis, 30 Aug. 1482; [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00067886-4)
+9. Tekst u izdanju 5, Rim, S. Plannck, 1482 (djelovao 1481-1487); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
+10. Tekst u izdanju 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063784-8)
 13. Hrvatski prijevod
 
 ### Komentari uz Govor za Pietra Riarija
@@ -44,3 +45,7 @@ Prezentacija na Colloquia Maruliana XXVI (2016): [Toward a critical edition. Nic
 Pietro Riario, [biografska skica](Riario.md) (engleski)
 
 ### Izdanja Nikolina govora
+
+## Poveznice
+
+Zbirka poveznica o Nikoli Modruškom na bibsonomy.org: [www.bibsonomy.org/user/filologanoga/nikolamodruski](https://www.bibsonomy.org/user/filologanoga/nikolamodruski)
