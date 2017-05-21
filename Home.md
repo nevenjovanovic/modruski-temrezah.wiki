@@ -15,11 +15,11 @@
 3. Osnovni tekst s oznakama imena (ljudi i mjesta) i referencija (na ljude i mjesta)
 4. Osnovni tekst s oznakama citata i parafraza drugih tekstova
 5. Osnovni tekst s oznakama priređivačkih zahvata
-6. Tekst u izdanju 1 (povezan s digitalnim faksimilom)
+6. Tekst u izdanju 1, R. de Vulterris, 1474 (povezan s digitalnim faksimilom)
 7. Tekst u izdanju 2
 8. Tekst u izdanju 3
 9. Tekst u izdanju 4
-10. Tekst u izdanju 5
+10. Tekst u izdanju 5, Rim, S. Plannck, 1482
 13. Hrvatski prijevod
 
 ### Komentari uz Govor za Pietra Riarija
@@ -31,7 +31,16 @@
 5. Tekstualni komentar
 6. Stvarni komentar
 
-### O Nikoli Modruškom
+## Istraživanja
+
+Prezentacija na Colloquia Maruliana XXVI (2016): [Toward a critical edition. Nicholas, bishop of Modruš: Oratio de funere Petri cardinalis S. Sixti (1474)](http://croala.ffzg.unizg.hr/sunoikisis/jovanovic-modruskiriario.html)
+
+## O Nikoli Modruškom
 
 [Biografska skica](Life.md) (engleski)
 
+## O Govoru za Pietra Riarija
+
+Pietro Riario, [biografska skica](Riario.md) (engleski)
+
+### Izdanja Nikolina govora
