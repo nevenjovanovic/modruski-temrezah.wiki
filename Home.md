@@ -51,7 +51,12 @@ Tiskana izdanja (v. gore)
 Rukopisi:
 
 + [Clm 461](http://webserver.erwin-rauner.de/halm/vsignatur2.asp?vsignatur=461), München
++ Rim, Corsin. 583 (45 C 18), 123v-125v (Kristeller 110)
++ Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248)
++ Venecija, Marc. Lat. cl. XIV, 265 (4501), 143? (Kristeller 269)
++ Vatikan, Vat. lat. 8750, 213-219 (Kristeller 385-6)
 + Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., I.B.6. - [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
++ Olomouc
 
 
 ## Poveznice
