@@ -28,7 +28,7 @@
 1. Gramatička analiza (morfologija)
 2. Metrička analiza (prozodija, prozni ritam)
 3. Tumač imena osoba i mjesta (i referencija na osobe i mjesta)
-4. Retorički komentar
+4. Retorički komentar - [struktura govora](Riario-govor-struktura.md)
 5. Tekstualni komentar
 6. Stvarni komentar
 
