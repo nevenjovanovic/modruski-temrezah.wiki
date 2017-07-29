@@ -1,7 +1,6 @@
 # Tematska i retorička struktura Nikolina govora za Pietra Riarija
 
 1. Uvod
-
 2. Pripovjedni dio: Riarijev život i vrline
   
   2.1 Domovina i rod
@@ -28,8 +27,7 @@
   
   2.9 Mudrost na dužnosti
   
-    2.9.1 Mudrost u diplomatskoj misiji u Italiji
-    
+    2.9.1 Mudrost u diplomatskoj misiji u Italiji   
     2.9.2 Mudrost u prihvaćanju "uresa"
     
   2.10 Pristupačnost
@@ -40,12 +38,9 @@
     
   2.12 Pravičnost
   
-    2.12.1 Pravičnost pri povratu Imole
-    
-    2.12.2 Pravičnost u ophođenju s dužnosnicima
-    
-    2.12.3 Pravičnost u izdavanju isprava
-    
+    2.12.1 Pravičnost pri povratu Imole    
+    2.12.2 Pravičnost u ophođenju s dužnosnicima    
+    2.12.3 Pravičnost u izdavanju isprava    
     2.12.4 Pravičnost u sastavljanju oporuke
     
   2.13 Izostavljanje (praetermissio)
