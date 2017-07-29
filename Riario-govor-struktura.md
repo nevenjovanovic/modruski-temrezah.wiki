@@ -5,9 +5,7 @@
 2. Pripovjedni dio: Riarijev život i vrline
 
   2.1 Domovina i rod
-  
   2.2 Vrline
-  
   2.3 Dječaštvo
   
     2.3.1 Dječaštvo: pobožnost (pietas)
