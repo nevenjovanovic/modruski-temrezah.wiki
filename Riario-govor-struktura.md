@@ -59,3 +59,10 @@
     
 3. Završni dio: pohvala i utjeha
 
+# Istaknute teme govora
+
++ Opravdanje uloge koju je papa namijenio nećaku
++ Ogledalo kardinala (i obnova crkve)
++ Obrana Riarija od optužbe za simoniju
++ Otkup Imole, uloga Girolama Riarija
++ Glas Riarijeva kućanstva (dvora) - oporuka koju nije uspio sastaviti
