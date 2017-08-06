@@ -59,10 +59,18 @@
     
 3. Završni dio: pohvala i utjeha
 
-# Istaknute teme govora
+# Istaknute teme govora - politička strategija
 
 + Opravdanje uloge koju je papa namijenio nećaku
 + Ogledalo kardinala (i obnova crkve)
 + Obrana Riarija od optužbe za simoniju
 + Otkup Imole, uloga Girolama Riarija
-+ Glas Riarijeva kućanstva (dvora) - oporuka koju nije uspio sastaviti
++ Glas Riarijeva kućanstva (dvora), prilično velike skupine ljudi - oporuka koju nije uspio sastaviti
+
+## Uočljivi sekundarni motivi
+
++ Inzistiranje na autopsiji i vjerodostojnosti ("prisutni mogu potvrditi...")
++ Pietrova čudesna učenost (prudentia)
++ Izbor pape kao čin providnosti
++ Uzvisivanje neznatnih kao čin providnosti: infirma mundi eligere...
+
