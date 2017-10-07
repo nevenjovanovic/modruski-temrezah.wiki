@@ -63,7 +63,7 @@
 
 + Opravdanje uloge koju je papa namijenio nećaku
 + Ogledalo kardinala (i obnova crkve)
-+ Obrana Riarija od optužbe za simoniju
++ Obrana Riarija od optužbe za simoniju (i implicitno angažiranje kardinalskog zbora na njegovoj strani - sve je njih Gospodin izabrao, ili sve njih pogađaju optužbe protiv Riarija)
 + Otkup Imole, uloga Girolama Riarija
 + Glas Riarijeva kućanstva (dvora), prilično velike skupine ljudi - oporuka koju nije uspio sastaviti
 
@@ -73,4 +73,4 @@
 + Pietrova čudesna učenost (prudentia)
 + Izbor pape kao čin providnosti
 + Uzvisivanje neznatnih kao čin providnosti: infirma mundi eligere...
-
++ Izbor kardinala kao čin providnosti (vlast je od boga)

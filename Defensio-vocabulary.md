@@ -73,5 +73,9 @@ It turns out that a number of analyses lead to the same lemma through different 
 
 ## Forms with multiple analyses, but only one occurrence
 
+We start by reading the occurrence in context, and retrieving the LEMLAT set of analyses (in our TEI-transformed version). Done with the XQuery script [retrieve-LEMLAT-and-occurrence.xq]().
+
+The `@cert` attribute of the appropriate analysis is then updated to "100", the others are set to zero. This is done with the XQuery [replace-lemlat-analysis-with-certainties.xq](). The script uses the `transform with` expression to change several values in a node at once. The updated node is then written back to the database, and the file is exported to the `vocabulary` directory.
+
 ## Forms with multiple occurrences
 
