@@ -55,9 +55,9 @@ Rukopisi:
 + Rim, Corsin. 583 (45 C 18), 123v-125v (Kristeller 110)
 + Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248)
 + Venecija, Marc. Lat. cl. XIV, 265 (4501), 143? (Kristeller 269)
-+ Vatikan, Vat. lat. 8750, 213-219 (Kristeller 385-6)
++ Vatikan, [Vat. lat. 8750](https://digi.vatlib.it/view/MSS_Vat.lat.8750), 213-219 (Kristeller 385-6; digitalizat na slikama 184-192)
 + Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., I.B.6. - cc. 32r-54r; [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
-+ Olomouc
++ Olomouc, Vědecká knihovna v Olomouci [Textus varii; Historia Bohemica sign. M I 159](http://dig.vkol.cz/dig/mi159/popis.htm) (digitalni faksimil, Modruški [170r-174v](http://dig.vkol.cz/dig/mi159/0170r.htm))
 
 
 ## Poveznice
