@@ -51,8 +51,8 @@ Tiskana izdanja (v. gore)
 
 Rukopisi:
 
-+ [Clm 461](http://webserver.erwin-rauner.de/halm/vsignatur2.asp?vsignatur=461), München
-+ Rim, Corsin. 583 (45 C 18), 123v-125v (Kristeller 110)
++ [Clm 461](http://webserver.erwin-rauner.de/halm/vsignatur2.asp?vsignatur=461), Bayerische Staatsbibliothek, München; [signatura u Opac katalogu](https://opacplus.bsb-muenchen.de/search?oclcno=844070439&db=100)
++ Rim, Roma, Accademia Nazionale dei Lincei,Biblioteca dell'Accademia dei Lincei e Corsiniana, fondo principale, 583 -- Corsin. 583 (45 C 18), 123v-125v (Kristeller 110)
 + Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248)
 + Venecija, Marc. Lat. cl. XIV, 265 (4501), 143? (Kristeller 269)
 + Vatikan, [Vat. lat. 8750](https://digi.vatlib.it/view/MSS_Vat.lat.8750), 213-219 (Kristeller 385-6; digitalizat na slikama 184-192)
