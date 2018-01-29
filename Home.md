@@ -22,6 +22,7 @@
 9. Tekst u izdanju 5, Rim, [S. Plannck](http://www.treccani.it/enciclopedia/stephan-plannck_(Dizionario-Biografico)), 1482 (djelovao 1481-1487): [nikolamodr01.croala1394919.croala-lat3.plannck.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat3.plannck.xml); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
 10. Tekst u izdanju 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88): [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat6.guldinbeck.xml](https://github.com/nevenjovanovic/modruski-temrezah/raw/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat6.guldinbeck.xml); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063784-8)
 11. Tekst u rukopisnom prijepisu Vat. lat. 8750: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.msvatlat8750.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.msvatlat8750.xml)
+11. Tekst u rukopisnom prijepisu CLM 461: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.clm461.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.clm461.xml)
 13. Hrvatski prijevod
 
 ### Komentari uz Govor za Pietra Riarija
@@ -60,6 +61,28 @@ Rukopisi:
 + Olomouc, Vědecká knihovna v Olomouci [Textus varii; Historia Bohemica sign. M I 159](http://dig.vkol.cz/dig/mi159/popis.htm) (digitalni faksimil, Modruški [170r-174v](http://dig.vkol.cz/dig/mi159/0170r.htm))
 
 
-## Poveznice
+# Poveznice
 
 Zbirka poveznica o Nikoli Modruškom na bibsonomy.org: [www.bibsonomy.org/user/filologanoga/nikolamodruski](https://www.bibsonomy.org/user/filologanoga/nikolamodruski)
+
+# Specifične procedure označavanja -- TEI XML podskup za kritičko izdanje djela Nikole Modruškog
+
+Za specifične potrebe kritičkog izdanja dvaju djela Nikole Modruškog iz velikog smo skupa TEI XML elemenata (obuhvaća preko 600 oznaka) odabrali poseban podskup. On je definiran ODD dokumentima, koji ujedno služe i za provjeru pridržavamo li se naših internih pravila.
+
+Neka su pravila opisana u nastavku.
+
+## Kolacioniranje
+
+Posebnu cjelinu unutar izdanja djela Nikole Modruškog čini provjera tekstualnih varijanata u tiskanim i rukopisnim izvorima. Za tu smo cjelinu priredili poseban podskup TEI XML elemenata.
+
+U toj cjelini nailazimo na sljedeće slagarske i prepisivačke izmjene:
+
+1. [Redoslijed](Redoslijed.md) (riječi koje nalazimo i u ostalim izvorima pojedinog djela, ali zapisane drugačijim redom)
+2. [Pravopis](Pravopis.md) (riječi u kontekstu točne, ali zapisane na neočekivan način u odnosu na današnju pravopisnu normu latinskog)
+3. [Pogrešna čitanja](Pogresna_citanja.md) (pravopisno točna, ali u kontekstu neumjesna)
+4. Slovne pogreške
+4. [Granični slučajevi](Granicni_slucajevi.md)
+4. [Izostavljanja](Izostavljanja.md)
+5. [Dodavanja](Dodavanja.md)
+
+## Interpretacija
