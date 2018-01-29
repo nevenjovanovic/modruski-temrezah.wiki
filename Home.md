@@ -23,6 +23,7 @@
 10. Tekst u izdanju 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88): [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat6.guldinbeck.xml](https://github.com/nevenjovanovic/modruski-temrezah/raw/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat6.guldinbeck.xml); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063784-8)
 11. Tekst u rukopisnom prijepisu Vat. lat. 8750: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.msvatlat8750.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.msvatlat8750.xml)
 11. Tekst u rukopisnom prijepisu CLM 461: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.clm461.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.clm461.xml)
+11. Tekst u rukopisnom prijepisu Palermo, Biblioteca centrale della Regione siciliana, I.B.6. - cc. 32r-54r: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.palermoms1b6.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.palermoms1b6.xml)
 13. Hrvatski prijevod
 
 ### Komentari uz Govor za Pietra Riarija
