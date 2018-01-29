@@ -57,7 +57,7 @@ Rukopisi:
 + Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248)
 + Venecija, Marc. Lat. cl. XIV, 265 (4501), 143? (Kristeller 269)
 + Vatikan, [Vat. lat. 8750](https://digi.vatlib.it/view/MSS_Vat.lat.8750), 213-219 (Kristeller 385-6; digitalizat na slikama 184-192)
-+ Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., I.B.6. - cc. 32r-54r; [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
++ Palermo, Biblioteca centrale della Regione siciliana, Palermo, Manoscritti B.C.R.S., [I.B.6. - cc. 32r-54r](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.palermoms1b6.xml); [opis](http://manus.iccu.sbn.it//opac_SchedaScheda.php?ID=0000051534)
 + Olomouc, Vědecká knihovna v Olomouci [Textus varii; Historia Bohemica sign. M I 159](http://dig.vkol.cz/dig/mi159/popis.htm) (digitalni faksimil, Modruški [170r-174v](http://dig.vkol.cz/dig/mi159/0170r.htm))
 
 
