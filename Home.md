@@ -30,7 +30,7 @@
 1. Gramatička analiza (morfologija)
 2. Metrička analiza (prozodija, prozni ritam)
 3. Tumač imena osoba i mjesta (i referencija na osobe i mjesta)
-4. Retorički komentar - [struktura govora](Riario-govor-struktura.md)
+4. Retorički komentar - [struktura govora](Riario-govor-struktura)
 5. Tekstualni komentar
 6. Stvarni komentar
 
@@ -40,11 +40,11 @@ Prezentacija na Colloquia Maruliana XXVI (2016): [Toward a critical edition. Nic
 
 ## O Nikoli Modruškom
 
-[Biografska skica](Life.md) (engleski)
+[Biografska skica](Life) (engleski)
 
 ## O Govoru za Pietra Riarija
 
-Pietro Riario, [biografska skica](Riario.md) (engleski)
+Pietro Riario, [biografska skica](Riario) (engleski)
 
 ### Izdanja Nikolina govora
 
@@ -83,6 +83,6 @@ U toj cjelini nailazimo na sljedeće slagarske i prepisivačke izmjene:
 4. Slovne pogreške
 4. [Granični slučajevi](Granicni_slucajevi)
 4. [Izostavljanja](Izostavljanja)
-5. [Dodavanja](https://github.com/nevenjovanovic/modruski-temrezah/wiki/Dodavanja.md)
+5. [Dodavanja](https://github.com/nevenjovanovic/modruski-temrezah/wiki/Dodavanja)
 
 ## Interpretacija
