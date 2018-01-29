@@ -77,12 +77,12 @@ Posebnu cjelinu unutar izdanja djela Nikole Modruškog čini provjera tekstualni
 
 U toj cjelini nailazimo na sljedeće slagarske i prepisivačke izmjene:
 
-1. [Redoslijed](Redoslijed.md) (riječi koje nalazimo i u ostalim izvorima pojedinog djela, ali zapisane drugačijim redom)
-2. [Pravopis](Pravopis.md) (riječi u kontekstu točne, ali zapisane na neočekivan način u odnosu na današnju pravopisnu normu latinskog)
-3. [Pogrešna čitanja](Pogresna_citanja.md) (pravopisno točna, ali u kontekstu neumjesna)
+1. [Redoslijed](Redoslijed) (riječi koje nalazimo i u ostalim izvorima pojedinog djela, ali zapisane drugačijim redom)
+2. [Pravopis](Pravopis) (riječi u kontekstu točne, ali zapisane na neočekivan način u odnosu na današnju pravopisnu normu latinskog)
+3. [Pogrešna čitanja](Pogresna_citanja) (pravopisno točna, ali u kontekstu neumjesna)
 4. Slovne pogreške
-4. [Granični slučajevi](Granicni_slucajevi.md)
-4. [Izostavljanja](Izostavljanja.md)
-5. [Dodavanja](Dodavanja.md)
+4. [Granični slučajevi](Granicni_slucajevi)
+4. [Izostavljanja](Izostavljanja)
+5. [Dodavanja](https://github.com/nevenjovanovic/modruski-temrezah/wiki/Dodavanja.md)
 
 ## Interpretacija
