@@ -76,7 +76,7 @@ Neka su pravila opisana u nastavku.
 
 Posebnu cjelinu unutar izdanja djela Nikole Modruškog čini provjera tekstualnih varijanata u tiskanim i rukopisnim izvorima. Za tu smo cjelinu priredili poseban podskup TEI XML elemenata.
 
-U toj cjelini nailazimo na sljedeće slagarske i prepisivačke izmjene:
+Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 
 1. [Redoslijed](Redoslijed) (riječi koje nalazimo i u ostalim izvorima pojedinog djela, ali zapisane drugačijim redom)
 2. [Pravopis](Pravopis) (riječi u kontekstu točne, ali zapisane na neočekivan način u odnosu na današnju pravopisnu normu latinskog)
