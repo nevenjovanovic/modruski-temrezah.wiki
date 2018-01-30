@@ -9,10 +9,10 @@ Primjer:
 ```xml
 
 	<w>omnium</w>
-    <sic resp="#viaf6913774">
+<sic resp="#viaf6913774">
 	<w>deo</w>
     <w>rectore</w>
-	</sic>
+</sic>
     <w>futurus</w>
 
 ```
