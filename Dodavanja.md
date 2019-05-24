@@ -1,6 +1,6 @@
 # Kolacioniranje djela Nikole Modruškoga: dodavanja u izvorima
 
-Ono što je u rukopisu dodano, tj. izostaje u većini rukopisa ili u osnovnom izdanju, označava se elementom `add`, bilo da se radi o jednoj riječi ili o više njih.
+Ono što je u rukopisu dodano, tj. izostaje u većini rukopisa ili u osnovnom izdanju, označava se elementom `add`, bilo da se radi o jednoj riječi ili o više njih. Kao odgovoran za dodavanje navodi se `scriba` (u transkripcijama nema uredničkih intervencija).
 
 Primjer:
 
