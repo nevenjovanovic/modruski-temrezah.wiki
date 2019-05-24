@@ -88,4 +88,21 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 4. [Izostavljanja](Izostavljanja)
 5. [Dodavanja](https://github.com/nevenjovanovic/modruski-temrezah/wiki/Dodavanja)
 
+## Aparat
+
+### Kratice izvora
+
+1. V = Tiskano izdanje 1, Rim, In domo Antonii et Raphaelis de Vulterris (1474)
+2. Ge = Tiskano izdanje 2, Rim, Johannes Gensberg (1474)
+3. R = Tiskano izdanje 3, Rostock, Fratres Domus Horti Viridis ad S. Michaelem, 1476
+4. C = Tiskano izdanje 4, Padova, [Matthaeus Cerdonis](http://www.treccani.it/enciclopedia/matteo-cerdonis_(Dizionario-Biografico)/), 30 Aug. 1482
+5. P = Tiskano izdanje 5, Rim, [S. Plannck](http://www.treccani.it/enciclopedia/stephan-plannck_(Dizionario-Biografico)), 1482 (djelovao 1481-1487)
+6. Gd = Tiskano izdanje 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88)
+7. va = Rukopisni prijepis 1, Vat. lat. 8750
+8. m =  Rukopisni prijepis 2, CLM 461
+9. pa =  Rukopisni prijepis 3, Palermo, Biblioteca centrale della Regione siciliana, I.B.6. - cc. 32r-54r
+10. o = Rukopisni prijepis 4, Olomouc, Vědecká knihovna v Olomouci [Textus varii; Historia Bohemica sign. M I 159](http://dig.vkol.cz/dig/mi159/popis.htm)
+11. ve = Rukopisni prijepis 5, Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248)
+12. co = Rukopisni prijepis 6, Rim, Accademia Nazionale dei Lincei, Biblioteca dell'Accademia dei Lincei e Corsiniana, fondo principale, 583 -- Corsin. 583 (45 C 18), 123v-125v (Kristeller 110)
+
 ## Interpretacija
