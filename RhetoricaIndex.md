@@ -7,7 +7,7 @@ Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensi
     <tr>
       <td>Figura</td>
       <td>Quot</td>
-      <td>Ana</td>
+      <td>Ubi et quibus complexionibus</td>
     </tr>
   </thead>
   <tr>
