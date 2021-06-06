@@ -14,1217 +14,2081 @@ Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensi
     <td>#MERISMUS</td>
     <td>1</td>
     <td>
-      <span n="365">#merismus</span>
+      <span>
+        <b>365</b>: #merismus</span>
     </td>
   </tr>
   <tr>
     <td>#ANTITHESIS</td>
     <td>13</td>
     <td>
-      <span n="32728">#anaphora #antithesis</span>
-      <span n="540">#antithesis</span>
-      <span n="9586">#antithesis</span>
-      <span n="13779">#antithesis</span>
-      <span n="18274">#antithesis</span>
-      <span n="18500">#antithesis</span>
-      <span n="26039">#antithesis</span>
-      <span n="29579">#antithesis #bimembre</span>
-      <span n="5098">#antithesis #homoioteleuton</span>
-      <span n="32202">#antithesis #paradoxon</span>
-      <span n="32528">#chiasmus #antithesis</span>
-      <span n="23658">#metaphora #antithesis</span>
-      <span n="12943">#probatio-signum #antithesis</span>
+      <span>
+        <b>32728</b>: #anaphora #antithesis</span>
+      <span>
+        <b>540</b>: #antithesis</span>
+      <span>
+        <b>9586</b>: #antithesis</span>
+      <span>
+        <b>13779</b>: #antithesis</span>
+      <span>
+        <b>18274</b>: #antithesis</span>
+      <span>
+        <b>18500</b>: #antithesis</span>
+      <span>
+        <b>26039</b>: #antithesis</span>
+      <span>
+        <b>29579</b>: #antithesis #bimembre</span>
+      <span>
+        <b>5098</b>: #antithesis #homoioteleuton</span>
+      <span>
+        <b>32202</b>: #antithesis #paradoxon</span>
+      <span>
+        <b>32528</b>: #chiasmus #antithesis</span>
+      <span>
+        <b>23658</b>: #metaphora #antithesis</span>
+      <span>
+        <b>12943</b>: #probatio-signum #antithesis</span>
     </td>
   </tr>
   <tr>
     <td>#litotes</td>
     <td>19</td>
     <td>
-      <span n="7137">#anastrophe #litotes</span>
-      <span n="602">#litotes</span>
-      <span n="3854">#litotes</span>
-      <span n="9180">#litotes</span>
-      <span n="13399">#litotes</span>
-      <span n="15245">#litotes</span>
-      <span n="15347">#litotes</span>
-      <span n="15443">#litotes</span>
-      <span n="24848">#litotes</span>
-      <span n="25374">#litotes</span>
-      <span n="30273">#litotes</span>
-      <span n="30326">#litotes</span>
-      <span n="32111">#litotes</span>
-      <span n="32253">#litotes</span>
-      <span n="13433">#litotes #bimembre</span>
-      <span n="13187">#litotes #interrogatio</span>
-      <span n="9300">#synecdocha #synecdocha-specie-genus #litotes</span>
-      <span n="17684">#synecdocha #synecdocha-specie-genus #litotes</span>
-      <span n="20100">#synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>7137</b>: #anastrophe #litotes</span>
+      <span>
+        <b>602</b>: #litotes</span>
+      <span>
+        <b>3854</b>: #litotes</span>
+      <span>
+        <b>9180</b>: #litotes</span>
+      <span>
+        <b>13399</b>: #litotes</span>
+      <span>
+        <b>15245</b>: #litotes</span>
+      <span>
+        <b>15347</b>: #litotes</span>
+      <span>
+        <b>15443</b>: #litotes</span>
+      <span>
+        <b>24848</b>: #litotes</span>
+      <span>
+        <b>25374</b>: #litotes</span>
+      <span>
+        <b>30273</b>: #litotes</span>
+      <span>
+        <b>30326</b>: #litotes</span>
+      <span>
+        <b>32111</b>: #litotes</span>
+      <span>
+        <b>32253</b>: #litotes</span>
+      <span>
+        <b>13433</b>: #litotes #bimembre</span>
+      <span>
+        <b>13187</b>: #litotes #interrogatio</span>
+      <span>
+        <b>9300</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>17684</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>20100</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
     </td>
   </tr>
   <tr>
     <td>#bimembre</td>
     <td>111</td>
     <td>
-      <span n="24762">#alliteratio #epistrophe #pleonasmus #bimembre</span>
-      <span n="14331">#anaphora #bimembre #asyndeton</span>
-      <span n="6333">#anaphora #bimembre #synonymia</span>
-      <span n="9929">#anaphora #parallelismus #bimembre</span>
-      <span n="9475">#anaphora #synonymia #bimembre</span>
-      <span n="28167">#anaphora #synonymia #bimembre</span>
-      <span n="29579">#antithesis #bimembre</span>
-      <span n="733">#bimembre</span>
-      <span n="4073">#bimembre</span>
-      <span n="4828">#bimembre</span>
-      <span n="6473">#bimembre</span>
-      <span n="7533">#bimembre</span>
-      <span n="7603">#bimembre</span>
-      <span n="7880">#bimembre</span>
-      <span n="8089">#bimembre</span>
-      <span n="8911">#bimembre</span>
-      <span n="9732">#bimembre</span>
-      <span n="10748">#bimembre</span>
-      <span n="12843">#bimembre</span>
-      <span n="13145">#bimembre</span>
-      <span n="13516">#bimembre</span>
-      <span n="13625">#bimembre</span>
-      <span n="13699">#bimembre</span>
-      <span n="14977">#bimembre</span>
-      <span n="15522">#bimembre</span>
-      <span n="16143">#bimembre</span>
-      <span n="16431">#bimembre</span>
-      <span n="18091">#bimembre</span>
-      <span n="18577">#bimembre</span>
-      <span n="18619">#bimembre</span>
-      <span n="19375">#bimembre</span>
-      <span n="19474">#bimembre</span>
-      <span n="19637">#bimembre</span>
-      <span n="20268">#bimembre</span>
-      <span n="20621">#bimembre</span>
-      <span n="21982">#bimembre</span>
-      <span n="22732">#bimembre</span>
-      <span n="27129">#bimembre</span>
-      <span n="27437">#bimembre</span>
-      <span n="27620">#bimembre</span>
-      <span n="27933">#bimembre</span>
-      <span n="28399">#bimembre</span>
-      <span n="28465">#bimembre</span>
-      <span n="31249">#bimembre</span>
-      <span n="31348">#bimembre</span>
-      <span n="31649">#bimembre</span>
-      <span n="32453">#bimembre</span>
-      <span n="32691">#bimembre</span>
-      <span n="27990">#bimembre #alliteratio</span>
-      <span n="3320">#bimembre #anaphora</span>
-      <span n="3444">#bimembre #anaphora</span>
-      <span n="6223">#bimembre #anaphora</span>
-      <span n="7436">#bimembre #anaphora</span>
-      <span n="14854">#bimembre #anaphora</span>
-      <span n="22028">#bimembre #anaphora</span>
-      <span n="23904">#bimembre #anaphora</span>
-      <span n="26472">#bimembre #anaphora</span>
-      <span n="27354">#bimembre #anaphora</span>
-      <span n="27843">#bimembre #anaphora</span>
-      <span n="30335">#bimembre #anaphora</span>
-      <span n="32256">#bimembre #anaphora</span>
-      <span n="1777">#bimembre #anaphora #anastrophe</span>
-      <span n="10968">#bimembre #anaphora #asyndeton #parallelismus</span>
-      <span n="28974">#bimembre #anaphora #chiasmus #parallelismus</span>
-      <span n="13244">#bimembre #anaphora #homoioteleuton</span>
-      <span n="19534">#bimembre #anaphora #homoioteleuton</span>
-      <span n="931">#bimembre #anaphora #parallelismus</span>
-      <span n="26567">#bimembre #anaphora #parallelismus</span>
-      <span n="12255">#bimembre #anaphora #parallelismus #asyndeton</span>
-      <span n="9217">#bimembre #anaphora #synonymia</span>
-      <span n="29641">#bimembre #anaphora #synonymia</span>
-      <span n="27758">#bimembre #asyndeton #anaphora</span>
-      <span n="7960">#bimembre #chiasmus</span>
-      <span n="9117">#bimembre #chiasmus</span>
-      <span n="18837">#bimembre #chiasmus</span>
-      <span n="26169">#bimembre #gradatio</span>
-      <span n="28634">#bimembre #homoioteleuton #sonus</span>
-      <span n="1149">#bimembre #parallelismus</span>
-      <span n="17984">#bimembre #parallelismus</span>
-      <span n="6172">#bimembre #parallelismus #anaphora</span>
-      <span n="6898">#bimembre #parallelismus #anaphora</span>
-      <span n="30768">#bimembre #pleonasmus</span>
-      <span n="15726">#bimembre #polyptoton #parallelismus</span>
-      <span n="28070">#bimembre #sonus</span>
-      <span n="2558">#bimembre #synonymia</span>
-      <span n="6144">#bimembre #synonymia</span>
-      <span n="9859">#bimembre #synonymia</span>
-      <span n="10924">#bimembre #synonymia</span>
-      <span n="12946">#bimembre #synonymia</span>
-      <span n="15890">#bimembre #synonymia</span>
-      <span n="15920">#bimembre #synonymia</span>
-      <span n="17891">#bimembre #synonymia</span>
-      <span n="19053">#bimembre #synonymia</span>
-      <span n="20931">#bimembre #synonymia</span>
-      <span n="29161">#bimembre #synonymia</span>
-      <span n="29274">#bimembre #synonymia</span>
-      <span n="20005">#chiasmus #asyndeton #bimembre</span>
-      <span n="12200">#chiasmus #bimembre #asyndeton</span>
-      <span n="7160">#homoioteleuton #anaphora #bimembre</span>
-      <span n="12307">#homoioteleuton #bimembre #parallelismus</span>
-      <span n="32602">#hyperbaton #bimembre</span>
-      <span n="13433">#litotes #bimembre</span>
-      <span n="29476">#metaphora #bimembre</span>
-      <span n="29582">#pleonasmus #synonymia #anaphora #bimembre</span>
-      <span n="3702">#pleonasmus #synonymia #bimembre</span>
-      <span n="3761">#pleonasmus #synonymia #bimembre</span>
-      <span n="5034">#polyptoton #parallelismus #bimembre</span>
-      <span n="1048">#sonus #paronomasia #bimembre #polyptoton</span>
-      <span n="29350">#synonymia #anaphora #bimembre #personificatio #metaphora</span>
-      <span n="29193">#synonymia #metaphora #bimembre</span>
-      <span n="3664">#synonymia #pleonasmus #bimembre</span>
+      <span>
+        <b>24762</b>: #alliteratio #epistrophe #pleonasmus #bimembre</span>
+      <span>
+        <b>14331</b>: #anaphora #bimembre #asyndeton</span>
+      <span>
+        <b>6333</b>: #anaphora #bimembre #synonymia</span>
+      <span>
+        <b>9929</b>: #anaphora #parallelismus #bimembre</span>
+      <span>
+        <b>9475</b>: #anaphora #synonymia #bimembre</span>
+      <span>
+        <b>28167</b>: #anaphora #synonymia #bimembre</span>
+      <span>
+        <b>29579</b>: #antithesis #bimembre</span>
+      <span>
+        <b>733</b>: #bimembre</span>
+      <span>
+        <b>4073</b>: #bimembre</span>
+      <span>
+        <b>4828</b>: #bimembre</span>
+      <span>
+        <b>6473</b>: #bimembre</span>
+      <span>
+        <b>7533</b>: #bimembre</span>
+      <span>
+        <b>7603</b>: #bimembre</span>
+      <span>
+        <b>7880</b>: #bimembre</span>
+      <span>
+        <b>8089</b>: #bimembre</span>
+      <span>
+        <b>8911</b>: #bimembre</span>
+      <span>
+        <b>9732</b>: #bimembre</span>
+      <span>
+        <b>10748</b>: #bimembre</span>
+      <span>
+        <b>12843</b>: #bimembre</span>
+      <span>
+        <b>13145</b>: #bimembre</span>
+      <span>
+        <b>13516</b>: #bimembre</span>
+      <span>
+        <b>13625</b>: #bimembre</span>
+      <span>
+        <b>13699</b>: #bimembre</span>
+      <span>
+        <b>14977</b>: #bimembre</span>
+      <span>
+        <b>15522</b>: #bimembre</span>
+      <span>
+        <b>16143</b>: #bimembre</span>
+      <span>
+        <b>16431</b>: #bimembre</span>
+      <span>
+        <b>18091</b>: #bimembre</span>
+      <span>
+        <b>18577</b>: #bimembre</span>
+      <span>
+        <b>18619</b>: #bimembre</span>
+      <span>
+        <b>19375</b>: #bimembre</span>
+      <span>
+        <b>19474</b>: #bimembre</span>
+      <span>
+        <b>19637</b>: #bimembre</span>
+      <span>
+        <b>20268</b>: #bimembre</span>
+      <span>
+        <b>20621</b>: #bimembre</span>
+      <span>
+        <b>21982</b>: #bimembre</span>
+      <span>
+        <b>22732</b>: #bimembre</span>
+      <span>
+        <b>27129</b>: #bimembre</span>
+      <span>
+        <b>27437</b>: #bimembre</span>
+      <span>
+        <b>27620</b>: #bimembre</span>
+      <span>
+        <b>27933</b>: #bimembre</span>
+      <span>
+        <b>28399</b>: #bimembre</span>
+      <span>
+        <b>28465</b>: #bimembre</span>
+      <span>
+        <b>31249</b>: #bimembre</span>
+      <span>
+        <b>31348</b>: #bimembre</span>
+      <span>
+        <b>31649</b>: #bimembre</span>
+      <span>
+        <b>32453</b>: #bimembre</span>
+      <span>
+        <b>32691</b>: #bimembre</span>
+      <span>
+        <b>27990</b>: #bimembre #alliteratio</span>
+      <span>
+        <b>3320</b>: #bimembre #anaphora</span>
+      <span>
+        <b>3444</b>: #bimembre #anaphora</span>
+      <span>
+        <b>6223</b>: #bimembre #anaphora</span>
+      <span>
+        <b>7436</b>: #bimembre #anaphora</span>
+      <span>
+        <b>14854</b>: #bimembre #anaphora</span>
+      <span>
+        <b>22028</b>: #bimembre #anaphora</span>
+      <span>
+        <b>23904</b>: #bimembre #anaphora</span>
+      <span>
+        <b>26472</b>: #bimembre #anaphora</span>
+      <span>
+        <b>27354</b>: #bimembre #anaphora</span>
+      <span>
+        <b>27843</b>: #bimembre #anaphora</span>
+      <span>
+        <b>30335</b>: #bimembre #anaphora</span>
+      <span>
+        <b>32256</b>: #bimembre #anaphora</span>
+      <span>
+        <b>1777</b>: #bimembre #anaphora #anastrophe</span>
+      <span>
+        <b>10968</b>: #bimembre #anaphora #asyndeton #parallelismus</span>
+      <span>
+        <b>28974</b>: #bimembre #anaphora #chiasmus #parallelismus</span>
+      <span>
+        <b>13244</b>: #bimembre #anaphora #homoioteleuton</span>
+      <span>
+        <b>19534</b>: #bimembre #anaphora #homoioteleuton</span>
+      <span>
+        <b>931</b>: #bimembre #anaphora #parallelismus</span>
+      <span>
+        <b>26567</b>: #bimembre #anaphora #parallelismus</span>
+      <span>
+        <b>12255</b>: #bimembre #anaphora #parallelismus #asyndeton</span>
+      <span>
+        <b>9217</b>: #bimembre #anaphora #synonymia</span>
+      <span>
+        <b>29641</b>: #bimembre #anaphora #synonymia</span>
+      <span>
+        <b>27758</b>: #bimembre #asyndeton #anaphora</span>
+      <span>
+        <b>7960</b>: #bimembre #chiasmus</span>
+      <span>
+        <b>9117</b>: #bimembre #chiasmus</span>
+      <span>
+        <b>18837</b>: #bimembre #chiasmus</span>
+      <span>
+        <b>26169</b>: #bimembre #gradatio</span>
+      <span>
+        <b>28634</b>: #bimembre #homoioteleuton #sonus</span>
+      <span>
+        <b>1149</b>: #bimembre #parallelismus</span>
+      <span>
+        <b>17984</b>: #bimembre #parallelismus</span>
+      <span>
+        <b>6172</b>: #bimembre #parallelismus #anaphora</span>
+      <span>
+        <b>6898</b>: #bimembre #parallelismus #anaphora</span>
+      <span>
+        <b>30768</b>: #bimembre #pleonasmus</span>
+      <span>
+        <b>15726</b>: #bimembre #polyptoton #parallelismus</span>
+      <span>
+        <b>28070</b>: #bimembre #sonus</span>
+      <span>
+        <b>2558</b>: #bimembre #synonymia</span>
+      <span>
+        <b>6144</b>: #bimembre #synonymia</span>
+      <span>
+        <b>9859</b>: #bimembre #synonymia</span>
+      <span>
+        <b>10924</b>: #bimembre #synonymia</span>
+      <span>
+        <b>12946</b>: #bimembre #synonymia</span>
+      <span>
+        <b>15890</b>: #bimembre #synonymia</span>
+      <span>
+        <b>15920</b>: #bimembre #synonymia</span>
+      <span>
+        <b>17891</b>: #bimembre #synonymia</span>
+      <span>
+        <b>19053</b>: #bimembre #synonymia</span>
+      <span>
+        <b>20931</b>: #bimembre #synonymia</span>
+      <span>
+        <b>29161</b>: #bimembre #synonymia</span>
+      <span>
+        <b>29274</b>: #bimembre #synonymia</span>
+      <span>
+        <b>20005</b>: #chiasmus #asyndeton #bimembre</span>
+      <span>
+        <b>12200</b>: #chiasmus #bimembre #asyndeton</span>
+      <span>
+        <b>7160</b>: #homoioteleuton #anaphora #bimembre</span>
+      <span>
+        <b>12307</b>: #homoioteleuton #bimembre #parallelismus</span>
+      <span>
+        <b>32602</b>: #hyperbaton #bimembre</span>
+      <span>
+        <b>13433</b>: #litotes #bimembre</span>
+      <span>
+        <b>29476</b>: #metaphora #bimembre</span>
+      <span>
+        <b>29582</b>: #pleonasmus #synonymia #anaphora #bimembre</span>
+      <span>
+        <b>3702</b>: #pleonasmus #synonymia #bimembre</span>
+      <span>
+        <b>3761</b>: #pleonasmus #synonymia #bimembre</span>
+      <span>
+        <b>5034</b>: #polyptoton #parallelismus #bimembre</span>
+      <span>
+        <b>1048</b>: #sonus #paronomasia #bimembre #polyptoton</span>
+      <span>
+        <b>29350</b>: #synonymia #anaphora #bimembre #personificatio #metaphora</span>
+      <span>
+        <b>29193</b>: #synonymia #metaphora #bimembre</span>
+      <span>
+        <b>3664</b>: #synonymia #pleonasmus #bimembre</span>
     </td>
   </tr>
   <tr>
     <td>#comparatio</td>
     <td>45</td>
     <td>
-      <span n="781">#comparatio</span>
-      <span n="1045">#comparatio</span>
-      <span n="2215">#comparatio</span>
-      <span n="2936">#comparatio</span>
-      <span n="3063">#comparatio</span>
-      <span n="3101">#comparatio</span>
-      <span n="3640">#comparatio</span>
-      <span n="3947">#comparatio</span>
-      <span n="4586">#comparatio</span>
-      <span n="6114">#comparatio</span>
-      <span n="7107">#comparatio</span>
-      <span n="7433">#comparatio</span>
-      <span n="8045">#comparatio</span>
-      <span n="8429">#comparatio</span>
-      <span n="10322">#comparatio</span>
-      <span n="10697">#comparatio</span>
-      <span n="11156">#comparatio</span>
-      <span n="12057">#comparatio</span>
-      <span n="12533">#comparatio</span>
-      <span n="12622">#comparatio</span>
-      <span n="12694">#comparatio</span>
-      <span n="12884">#comparatio</span>
-      <span n="12997">#comparatio</span>
-      <span n="15076">#comparatio</span>
-      <span n="17477">#comparatio</span>
-      <span n="19197">#comparatio</span>
-      <span n="19829">#comparatio</span>
-      <span n="19883">#comparatio</span>
-      <span n="20507">#comparatio</span>
-      <span n="20516">#comparatio</span>
-      <span n="20877">#comparatio</span>
-      <span n="21159">#comparatio</span>
-      <span n="21269">#comparatio</span>
-      <span n="23807">#comparatio</span>
-      <span n="24339">#comparatio</span>
-      <span n="25525">#comparatio</span>
-      <span n="25718">#comparatio</span>
-      <span n="26523">#comparatio</span>
-      <span n="28233">#comparatio</span>
-      <span n="30419">#comparatio</span>
-      <span n="31913">#comparatio</span>
-      <span n="32250">#comparatio</span>
-      <span n="32766">#comparatio</span>
-      <span n="20644">#comparatio #correctio</span>
-      <span n="4138">#comparatio #enthymema</span>
+      <span>
+        <b>781</b>: #comparatio</span>
+      <span>
+        <b>1045</b>: #comparatio</span>
+      <span>
+        <b>2215</b>: #comparatio</span>
+      <span>
+        <b>2936</b>: #comparatio</span>
+      <span>
+        <b>3063</b>: #comparatio</span>
+      <span>
+        <b>3101</b>: #comparatio</span>
+      <span>
+        <b>3640</b>: #comparatio</span>
+      <span>
+        <b>3947</b>: #comparatio</span>
+      <span>
+        <b>4586</b>: #comparatio</span>
+      <span>
+        <b>6114</b>: #comparatio</span>
+      <span>
+        <b>7107</b>: #comparatio</span>
+      <span>
+        <b>7433</b>: #comparatio</span>
+      <span>
+        <b>8045</b>: #comparatio</span>
+      <span>
+        <b>8429</b>: #comparatio</span>
+      <span>
+        <b>10322</b>: #comparatio</span>
+      <span>
+        <b>10697</b>: #comparatio</span>
+      <span>
+        <b>11156</b>: #comparatio</span>
+      <span>
+        <b>12057</b>: #comparatio</span>
+      <span>
+        <b>12533</b>: #comparatio</span>
+      <span>
+        <b>12622</b>: #comparatio</span>
+      <span>
+        <b>12694</b>: #comparatio</span>
+      <span>
+        <b>12884</b>: #comparatio</span>
+      <span>
+        <b>12997</b>: #comparatio</span>
+      <span>
+        <b>15076</b>: #comparatio</span>
+      <span>
+        <b>17477</b>: #comparatio</span>
+      <span>
+        <b>19197</b>: #comparatio</span>
+      <span>
+        <b>19829</b>: #comparatio</span>
+      <span>
+        <b>19883</b>: #comparatio</span>
+      <span>
+        <b>20507</b>: #comparatio</span>
+      <span>
+        <b>20516</b>: #comparatio</span>
+      <span>
+        <b>20877</b>: #comparatio</span>
+      <span>
+        <b>21159</b>: #comparatio</span>
+      <span>
+        <b>21269</b>: #comparatio</span>
+      <span>
+        <b>23807</b>: #comparatio</span>
+      <span>
+        <b>24339</b>: #comparatio</span>
+      <span>
+        <b>25525</b>: #comparatio</span>
+      <span>
+        <b>25718</b>: #comparatio</span>
+      <span>
+        <b>26523</b>: #comparatio</span>
+      <span>
+        <b>28233</b>: #comparatio</span>
+      <span>
+        <b>30419</b>: #comparatio</span>
+      <span>
+        <b>31913</b>: #comparatio</span>
+      <span>
+        <b>32250</b>: #comparatio</span>
+      <span>
+        <b>32766</b>: #comparatio</span>
+      <span>
+        <b>20644</b>: #comparatio #correctio</span>
+      <span>
+        <b>4138</b>: #comparatio #enthymema</span>
     </td>
   </tr>
   <tr>
     <td>#hyperbaton</td>
     <td>53</td>
     <td>
-      <span n="784">#hyperbaton</span>
-      <span n="872">#hyperbaton</span>
-      <span n="2359">#hyperbaton</span>
-      <span n="2895">#hyperbaton</span>
-      <span n="4703">#hyperbaton</span>
-      <span n="4730">#hyperbaton</span>
-      <span n="5199">#hyperbaton</span>
-      <span n="5353">#hyperbaton</span>
-      <span n="5433">#hyperbaton</span>
-      <span n="5691">#hyperbaton</span>
-      <span n="5882">#hyperbaton</span>
-      <span n="5974">#hyperbaton</span>
-      <span n="6655">#hyperbaton</span>
-      <span n="6854">#hyperbaton</span>
-      <span n="8491">#hyperbaton</span>
-      <span n="10143">#hyperbaton</span>
-      <span n="11624">#hyperbaton</span>
-      <span n="11767">#hyperbaton</span>
-      <span n="11914">#hyperbaton</span>
-      <span n="12467">#hyperbaton</span>
-      <span n="14533">#hyperbaton</span>
-      <span n="15370">#hyperbaton</span>
-      <span n="18040">#hyperbaton</span>
-      <span n="18165">#hyperbaton</span>
-      <span n="18283">#hyperbaton</span>
-      <span n="18377">#hyperbaton</span>
-      <span n="18527">#hyperbaton</span>
-      <span n="19735">#hyperbaton</span>
-      <span n="22876">#hyperbaton</span>
-      <span n="23368">#hyperbaton</span>
-      <span n="24089">#hyperbaton</span>
-      <span n="25527">#hyperbaton</span>
-      <span n="27171">#hyperbaton</span>
-      <span n="28098">#hyperbaton</span>
-      <span n="28338">#hyperbaton</span>
-      <span n="28579">#hyperbaton</span>
-      <span n="30070">#hyperbaton</span>
-      <span n="31474">#hyperbaton</span>
-      <span n="32053">#hyperbaton</span>
-      <span n="32544">#hyperbaton</span>
-      <span n="32818">#hyperbaton</span>
-      <span n="29424">#hyperbaton #abstractum</span>
-      <span n="32602">#hyperbaton #bimembre</span>
-      <span n="6470">#hyperbaton #metaphora</span>
-      <span n="9648">#hyperbaton #metaphora</span>
-      <span n="14294">#hyperbaton #metaphora</span>
-      <span n="21161">#hyperbaton #metaphora</span>
-      <span n="23411">#hyperbaton #metaphora</span>
-      <span n="28235">#hyperbaton #metaphora</span>
-      <span n="29545">#hyperbaton #metaphora</span>
-      <span n="10796">#hyperbaton #metaphora #personificatio</span>
-      <span n="30563">#hyperbaton #parenthesis</span>
-      <span n="20385">#poetice #hyperbaton</span>
+      <span>
+        <b>784</b>: #hyperbaton</span>
+      <span>
+        <b>872</b>: #hyperbaton</span>
+      <span>
+        <b>2359</b>: #hyperbaton</span>
+      <span>
+        <b>2895</b>: #hyperbaton</span>
+      <span>
+        <b>4703</b>: #hyperbaton</span>
+      <span>
+        <b>4730</b>: #hyperbaton</span>
+      <span>
+        <b>5199</b>: #hyperbaton</span>
+      <span>
+        <b>5353</b>: #hyperbaton</span>
+      <span>
+        <b>5433</b>: #hyperbaton</span>
+      <span>
+        <b>5691</b>: #hyperbaton</span>
+      <span>
+        <b>5882</b>: #hyperbaton</span>
+      <span>
+        <b>5974</b>: #hyperbaton</span>
+      <span>
+        <b>6655</b>: #hyperbaton</span>
+      <span>
+        <b>6854</b>: #hyperbaton</span>
+      <span>
+        <b>8491</b>: #hyperbaton</span>
+      <span>
+        <b>10143</b>: #hyperbaton</span>
+      <span>
+        <b>11624</b>: #hyperbaton</span>
+      <span>
+        <b>11767</b>: #hyperbaton</span>
+      <span>
+        <b>11914</b>: #hyperbaton</span>
+      <span>
+        <b>12467</b>: #hyperbaton</span>
+      <span>
+        <b>14533</b>: #hyperbaton</span>
+      <span>
+        <b>15370</b>: #hyperbaton</span>
+      <span>
+        <b>18040</b>: #hyperbaton</span>
+      <span>
+        <b>18165</b>: #hyperbaton</span>
+      <span>
+        <b>18283</b>: #hyperbaton</span>
+      <span>
+        <b>18377</b>: #hyperbaton</span>
+      <span>
+        <b>18527</b>: #hyperbaton</span>
+      <span>
+        <b>19735</b>: #hyperbaton</span>
+      <span>
+        <b>22876</b>: #hyperbaton</span>
+      <span>
+        <b>23368</b>: #hyperbaton</span>
+      <span>
+        <b>24089</b>: #hyperbaton</span>
+      <span>
+        <b>25527</b>: #hyperbaton</span>
+      <span>
+        <b>27171</b>: #hyperbaton</span>
+      <span>
+        <b>28098</b>: #hyperbaton</span>
+      <span>
+        <b>28338</b>: #hyperbaton</span>
+      <span>
+        <b>28579</b>: #hyperbaton</span>
+      <span>
+        <b>30070</b>: #hyperbaton</span>
+      <span>
+        <b>31474</b>: #hyperbaton</span>
+      <span>
+        <b>32053</b>: #hyperbaton</span>
+      <span>
+        <b>32544</b>: #hyperbaton</span>
+      <span>
+        <b>32818</b>: #hyperbaton</span>
+      <span>
+        <b>29424</b>: #hyperbaton #abstractum</span>
+      <span>
+        <b>32602</b>: #hyperbaton #bimembre</span>
+      <span>
+        <b>6470</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>9648</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>14294</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>21161</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>23411</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>28235</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>29545</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>10796</b>: #hyperbaton #metaphora #personificatio</span>
+      <span>
+        <b>30563</b>: #hyperbaton #parenthesis</span>
+      <span>
+        <b>20385</b>: #poetice #hyperbaton</span>
     </td>
   </tr>
   <tr>
     <td>#ANAPHORA</td>
     <td>62</td>
     <td>
-      <span n="32728">#anaphora #antithesis</span>
-      <span n="14506">#anaphora #asyndeton #dicolon #metaphora</span>
-      <span n="14331">#anaphora #bimembre #asyndeton</span>
-      <span n="6333">#anaphora #bimembre #synonymia</span>
-      <span n="24196">#anaphora #dicolon</span>
-      <span n="11159">#anaphora #dicolon #asyndeton</span>
-      <span n="23810">#anaphora #dicolon #asyndeton</span>
-      <span n="12802">#anaphora #dicolon #gradatio #asyndeton</span>
-      <span n="24477">#anaphora #dicolon #parallelismus</span>
-      <span n="12137">#anaphora #dicolon #parallelismus #asyndeton</span>
-      <span n="8543">#anaphora #gradatio #dicolon #asyndeton</span>
-      <span n="9929">#anaphora #parallelismus #bimembre</span>
-      <span n="3803">#anaphora #polyptoton</span>
-      <span n="9475">#anaphora #synonymia #bimembre</span>
-      <span n="28167">#anaphora #synonymia #bimembre</span>
-      <span n="18906">#anaphora #tricolon-crescens #asyndeton</span>
-      <span n="22526">#anaphora #tricolon-crescens #asyndeton</span>
-      <span n="5805">#anaphora #tricolon-crescens #gradatio</span>
-      <span n="23481">#anaphora #tricolon-crescens #percursio</span>
-      <span n="13986">#asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
-      <span n="3320">#bimembre #anaphora</span>
-      <span n="3444">#bimembre #anaphora</span>
-      <span n="6223">#bimembre #anaphora</span>
-      <span n="7436">#bimembre #anaphora</span>
-      <span n="14854">#bimembre #anaphora</span>
-      <span n="22028">#bimembre #anaphora</span>
-      <span n="23904">#bimembre #anaphora</span>
-      <span n="26472">#bimembre #anaphora</span>
-      <span n="27354">#bimembre #anaphora</span>
-      <span n="27843">#bimembre #anaphora</span>
-      <span n="30335">#bimembre #anaphora</span>
-      <span n="32256">#bimembre #anaphora</span>
-      <span n="1777">#bimembre #anaphora #anastrophe</span>
-      <span n="10968">#bimembre #anaphora #asyndeton #parallelismus</span>
-      <span n="28974">#bimembre #anaphora #chiasmus #parallelismus</span>
-      <span n="13244">#bimembre #anaphora #homoioteleuton</span>
-      <span n="19534">#bimembre #anaphora #homoioteleuton</span>
-      <span n="931">#bimembre #anaphora #parallelismus</span>
-      <span n="26567">#bimembre #anaphora #parallelismus</span>
-      <span n="12255">#bimembre #anaphora #parallelismus #asyndeton</span>
-      <span n="9217">#bimembre #anaphora #synonymia</span>
-      <span n="29641">#bimembre #anaphora #synonymia</span>
-      <span n="27758">#bimembre #asyndeton #anaphora</span>
-      <span n="6172">#bimembre #parallelismus #anaphora</span>
-      <span n="6898">#bimembre #parallelismus #anaphora</span>
-      <span n="27682">#chiasmus #anaphora #asyndeton</span>
-      <span n="12464">#chiasmus #anaphora #dicolon #gradatio</span>
-      <span n="2850">#chiasmus #dicolon #anaphora</span>
-      <span n="31561">#chiasmus #dicolon #anaphora</span>
-      <span n="24086">#chiasmus #dicolon #anaphora #asyndeton</span>
-      <span n="19293">#chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
-      <span n="32037">#chiasmus #parallelismus #anaphora</span>
-      <span n="11819">#dicolon #anaphora</span>
-      <span n="11856">#dicolon #anaphora</span>
-      <span n="15268">#dicolon #anaphora #homoioteleuton</span>
-      <span n="25270">#dicolon #anaphora #parallelismus</span>
-      <span n="11253">#dicolon #synonymia #anaphora #anastrophe</span>
-      <span n="7160">#homoioteleuton #anaphora #bimembre</span>
-      <span n="29582">#pleonasmus #synonymia #anaphora #bimembre</span>
-      <span n="22471">#probatio-testes #anaphora #dicolon</span>
-      <span n="29350">#synonymia #anaphora #bimembre #personificatio #metaphora</span>
-      <span n="16203">#tricolon-crescens #anaphora #asyndeton</span>
+      <span>
+        <b>32728</b>: #anaphora #antithesis</span>
+      <span>
+        <b>14506</b>: #anaphora #asyndeton #dicolon #metaphora</span>
+      <span>
+        <b>14331</b>: #anaphora #bimembre #asyndeton</span>
+      <span>
+        <b>6333</b>: #anaphora #bimembre #synonymia</span>
+      <span>
+        <b>24196</b>: #anaphora #dicolon</span>
+      <span>
+        <b>11159</b>: #anaphora #dicolon #asyndeton</span>
+      <span>
+        <b>23810</b>: #anaphora #dicolon #asyndeton</span>
+      <span>
+        <b>12802</b>: #anaphora #dicolon #gradatio #asyndeton</span>
+      <span>
+        <b>24477</b>: #anaphora #dicolon #parallelismus</span>
+      <span>
+        <b>12137</b>: #anaphora #dicolon #parallelismus #asyndeton</span>
+      <span>
+        <b>8543</b>: #anaphora #gradatio #dicolon #asyndeton</span>
+      <span>
+        <b>9929</b>: #anaphora #parallelismus #bimembre</span>
+      <span>
+        <b>3803</b>: #anaphora #polyptoton</span>
+      <span>
+        <b>9475</b>: #anaphora #synonymia #bimembre</span>
+      <span>
+        <b>28167</b>: #anaphora #synonymia #bimembre</span>
+      <span>
+        <b>18906</b>: #anaphora #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>22526</b>: #anaphora #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>5805</b>: #anaphora #tricolon-crescens #gradatio</span>
+      <span>
+        <b>23481</b>: #anaphora #tricolon-crescens #percursio</span>
+      <span>
+        <b>13986</b>: #asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
+      <span>
+        <b>3320</b>: #bimembre #anaphora</span>
+      <span>
+        <b>3444</b>: #bimembre #anaphora</span>
+      <span>
+        <b>6223</b>: #bimembre #anaphora</span>
+      <span>
+        <b>7436</b>: #bimembre #anaphora</span>
+      <span>
+        <b>14854</b>: #bimembre #anaphora</span>
+      <span>
+        <b>22028</b>: #bimembre #anaphora</span>
+      <span>
+        <b>23904</b>: #bimembre #anaphora</span>
+      <span>
+        <b>26472</b>: #bimembre #anaphora</span>
+      <span>
+        <b>27354</b>: #bimembre #anaphora</span>
+      <span>
+        <b>27843</b>: #bimembre #anaphora</span>
+      <span>
+        <b>30335</b>: #bimembre #anaphora</span>
+      <span>
+        <b>32256</b>: #bimembre #anaphora</span>
+      <span>
+        <b>1777</b>: #bimembre #anaphora #anastrophe</span>
+      <span>
+        <b>10968</b>: #bimembre #anaphora #asyndeton #parallelismus</span>
+      <span>
+        <b>28974</b>: #bimembre #anaphora #chiasmus #parallelismus</span>
+      <span>
+        <b>13244</b>: #bimembre #anaphora #homoioteleuton</span>
+      <span>
+        <b>19534</b>: #bimembre #anaphora #homoioteleuton</span>
+      <span>
+        <b>931</b>: #bimembre #anaphora #parallelismus</span>
+      <span>
+        <b>26567</b>: #bimembre #anaphora #parallelismus</span>
+      <span>
+        <b>12255</b>: #bimembre #anaphora #parallelismus #asyndeton</span>
+      <span>
+        <b>9217</b>: #bimembre #anaphora #synonymia</span>
+      <span>
+        <b>29641</b>: #bimembre #anaphora #synonymia</span>
+      <span>
+        <b>27758</b>: #bimembre #asyndeton #anaphora</span>
+      <span>
+        <b>6172</b>: #bimembre #parallelismus #anaphora</span>
+      <span>
+        <b>6898</b>: #bimembre #parallelismus #anaphora</span>
+      <span>
+        <b>27682</b>: #chiasmus #anaphora #asyndeton</span>
+      <span>
+        <b>12464</b>: #chiasmus #anaphora #dicolon #gradatio</span>
+      <span>
+        <b>2850</b>: #chiasmus #dicolon #anaphora</span>
+      <span>
+        <b>31561</b>: #chiasmus #dicolon #anaphora</span>
+      <span>
+        <b>24086</b>: #chiasmus #dicolon #anaphora #asyndeton</span>
+      <span>
+        <b>19293</b>: #chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
+      <span>
+        <b>32037</b>: #chiasmus #parallelismus #anaphora</span>
+      <span>
+        <b>11819</b>: #dicolon #anaphora</span>
+      <span>
+        <b>11856</b>: #dicolon #anaphora</span>
+      <span>
+        <b>15268</b>: #dicolon #anaphora #homoioteleuton</span>
+      <span>
+        <b>25270</b>: #dicolon #anaphora #parallelismus</span>
+      <span>
+        <b>11253</b>: #dicolon #synonymia #anaphora #anastrophe</span>
+      <span>
+        <b>7160</b>: #homoioteleuton #anaphora #bimembre</span>
+      <span>
+        <b>29582</b>: #pleonasmus #synonymia #anaphora #bimembre</span>
+      <span>
+        <b>22471</b>: #probatio-testes #anaphora #dicolon</span>
+      <span>
+        <b>29350</b>: #synonymia #anaphora #bimembre #personificatio #metaphora</span>
+      <span>
+        <b>16203</b>: #tricolon-crescens #anaphora #asyndeton</span>
     </td>
   </tr>
   <tr>
     <td>#PARALLELISMUS</td>
     <td>25</td>
     <td>
-      <span n="24477">#anaphora #dicolon #parallelismus</span>
-      <span n="12137">#anaphora #dicolon #parallelismus #asyndeton</span>
-      <span n="9929">#anaphora #parallelismus #bimembre</span>
-      <span n="10968">#bimembre #anaphora #asyndeton #parallelismus</span>
-      <span n="28974">#bimembre #anaphora #chiasmus #parallelismus</span>
-      <span n="931">#bimembre #anaphora #parallelismus</span>
-      <span n="26567">#bimembre #anaphora #parallelismus</span>
-      <span n="12255">#bimembre #anaphora #parallelismus #asyndeton</span>
-      <span n="1149">#bimembre #parallelismus</span>
-      <span n="17984">#bimembre #parallelismus</span>
-      <span n="6172">#bimembre #parallelismus #anaphora</span>
-      <span n="6898">#bimembre #parallelismus #anaphora</span>
-      <span n="15726">#bimembre #polyptoton #parallelismus</span>
-      <span n="32037">#chiasmus #parallelismus #anaphora</span>
-      <span n="25270">#dicolon #anaphora #parallelismus</span>
-      <span n="21428">#dicolon #asyndeton #polyptoton #parallelismus</span>
-      <span n="1900">#dicolon #homoioteleuton #parallelismus</span>
-      <span n="3499">#dicolon #parallelismus</span>
-      <span n="5954">#dicolon #parallelismus</span>
-      <span n="14053">#dicolon #parallelismus</span>
-      <span n="2095">#dicolon #parallelismus #poetice</span>
-      <span n="12307">#homoioteleuton #bimembre #parallelismus</span>
-      <span n="1353">#parallelismus #dicolon #homoioteleuton</span>
-      <span n="5309">#polyptoton #dicolon #parallelismus</span>
-      <span n="5034">#polyptoton #parallelismus #bimembre</span>
+      <span>
+        <b>24477</b>: #anaphora #dicolon #parallelismus</span>
+      <span>
+        <b>12137</b>: #anaphora #dicolon #parallelismus #asyndeton</span>
+      <span>
+        <b>9929</b>: #anaphora #parallelismus #bimembre</span>
+      <span>
+        <b>10968</b>: #bimembre #anaphora #asyndeton #parallelismus</span>
+      <span>
+        <b>28974</b>: #bimembre #anaphora #chiasmus #parallelismus</span>
+      <span>
+        <b>931</b>: #bimembre #anaphora #parallelismus</span>
+      <span>
+        <b>26567</b>: #bimembre #anaphora #parallelismus</span>
+      <span>
+        <b>12255</b>: #bimembre #anaphora #parallelismus #asyndeton</span>
+      <span>
+        <b>1149</b>: #bimembre #parallelismus</span>
+      <span>
+        <b>17984</b>: #bimembre #parallelismus</span>
+      <span>
+        <b>6172</b>: #bimembre #parallelismus #anaphora</span>
+      <span>
+        <b>6898</b>: #bimembre #parallelismus #anaphora</span>
+      <span>
+        <b>15726</b>: #bimembre #polyptoton #parallelismus</span>
+      <span>
+        <b>32037</b>: #chiasmus #parallelismus #anaphora</span>
+      <span>
+        <b>25270</b>: #dicolon #anaphora #parallelismus</span>
+      <span>
+        <b>21428</b>: #dicolon #asyndeton #polyptoton #parallelismus</span>
+      <span>
+        <b>1900</b>: #dicolon #homoioteleuton #parallelismus</span>
+      <span>
+        <b>3499</b>: #dicolon #parallelismus</span>
+      <span>
+        <b>5954</b>: #dicolon #parallelismus</span>
+      <span>
+        <b>14053</b>: #dicolon #parallelismus</span>
+      <span>
+        <b>2095</b>: #dicolon #parallelismus #poetice</span>
+      <span>
+        <b>12307</b>: #homoioteleuton #bimembre #parallelismus</span>
+      <span>
+        <b>1353</b>: #parallelismus #dicolon #homoioteleuton</span>
+      <span>
+        <b>5309</b>: #polyptoton #dicolon #parallelismus</span>
+      <span>
+        <b>5034</b>: #polyptoton #parallelismus #bimembre</span>
     </td>
   </tr>
   <tr>
     <td>#synecdocha</td>
     <td>14</td>
     <td>
-      <span n="1602">#abstractum #metonymia #synecdocha</span>
-      <span n="1876">#synecdocha</span>
-      <span n="16749">#synecdocha</span>
-      <span n="24008">#synecdocha</span>
-      <span n="32827">#synecdocha</span>
-      <span n="1852">#synecdocha #abstractum #personificatio #poetice</span>
-      <span n="997">#synecdocha #synecdocha-specie-genus</span>
-      <span n="11714">#synecdocha #synecdocha-specie-genus</span>
-      <span n="15603">#synecdocha #synecdocha-specie-genus</span>
-      <span n="17599">#synecdocha #synecdocha-specie-genus</span>
-      <span n="22352">#synecdocha #synecdocha-specie-genus</span>
-      <span n="9300">#synecdocha #synecdocha-specie-genus #litotes</span>
-      <span n="17684">#synecdocha #synecdocha-specie-genus #litotes</span>
-      <span n="20100">#synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>1602</b>: #abstractum #metonymia #synecdocha</span>
+      <span>
+        <b>1876</b>: #synecdocha</span>
+      <span>
+        <b>16749</b>: #synecdocha</span>
+      <span>
+        <b>24008</b>: #synecdocha</span>
+      <span>
+        <b>32827</b>: #synecdocha</span>
+      <span>
+        <b>1852</b>: #synecdocha #abstractum #personificatio #poetice</span>
+      <span>
+        <b>997</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>11714</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>15603</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>17599</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>22352</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>9300</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>17684</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>20100</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
     </td>
   </tr>
   <tr>
     <td>#synecdocha-specie-genus</td>
     <td>8</td>
     <td>
-      <span n="997">#synecdocha #synecdocha-specie-genus</span>
-      <span n="11714">#synecdocha #synecdocha-specie-genus</span>
-      <span n="15603">#synecdocha #synecdocha-specie-genus</span>
-      <span n="17599">#synecdocha #synecdocha-specie-genus</span>
-      <span n="22352">#synecdocha #synecdocha-specie-genus</span>
-      <span n="9300">#synecdocha #synecdocha-specie-genus #litotes</span>
-      <span n="17684">#synecdocha #synecdocha-specie-genus #litotes</span>
-      <span n="20100">#synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>997</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>11714</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>15603</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>17599</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>22352</b>: #synecdocha #synecdocha-specie-genus</span>
+      <span>
+        <b>9300</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>17684</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
+      <span>
+        <b>20100</b>: #synecdocha #synecdocha-specie-genus #litotes</span>
     </td>
   </tr>
   <tr>
     <td>#sonus</td>
     <td>7</td>
     <td>
-      <span n="28706">#alliteratio #sonus</span>
-      <span n="28634">#bimembre #homoioteleuton #sonus</span>
-      <span n="28070">#bimembre #sonus</span>
-      <span n="2471">#sonus</span>
-      <span n="8111">#sonus</span>
-      <span n="26611">#sonus</span>
-      <span n="1048">#sonus #paronomasia #bimembre #polyptoton</span>
+      <span>
+        <b>28706</b>: #alliteratio #sonus</span>
+      <span>
+        <b>28634</b>: #bimembre #homoioteleuton #sonus</span>
+      <span>
+        <b>28070</b>: #bimembre #sonus</span>
+      <span>
+        <b>2471</b>: #sonus</span>
+      <span>
+        <b>8111</b>: #sonus</span>
+      <span>
+        <b>26611</b>: #sonus</span>
+      <span>
+        <b>1048</b>: #sonus #paronomasia #bimembre #polyptoton</span>
     </td>
   </tr>
   <tr>
     <td>#PARONOMASIA</td>
     <td>1</td>
     <td>
-      <span n="1048">#sonus #paronomasia #bimembre #polyptoton</span>
+      <span>
+        <b>1048</b>: #sonus #paronomasia #bimembre #polyptoton</span>
     </td>
   </tr>
   <tr>
     <td>#POLYPTOTON</td>
     <td>8</td>
     <td>
-      <span n="3803">#anaphora #polyptoton</span>
-      <span n="15726">#bimembre #polyptoton #parallelismus</span>
-      <span n="21428">#dicolon #asyndeton #polyptoton #parallelismus</span>
-      <span n="19582">#dicolon #polyptoton #asyndeton</span>
-      <span n="10415">#polyptoton</span>
-      <span n="5309">#polyptoton #dicolon #parallelismus</span>
-      <span n="5034">#polyptoton #parallelismus #bimembre</span>
-      <span n="1048">#sonus #paronomasia #bimembre #polyptoton</span>
+      <span>
+        <b>3803</b>: #anaphora #polyptoton</span>
+      <span>
+        <b>15726</b>: #bimembre #polyptoton #parallelismus</span>
+      <span>
+        <b>21428</b>: #dicolon #asyndeton #polyptoton #parallelismus</span>
+      <span>
+        <b>19582</b>: #dicolon #polyptoton #asyndeton</span>
+      <span>
+        <b>10415</b>: #polyptoton</span>
+      <span>
+        <b>5309</b>: #polyptoton #dicolon #parallelismus</span>
+      <span>
+        <b>5034</b>: #polyptoton #parallelismus #bimembre</span>
+      <span>
+        <b>1048</b>: #sonus #paronomasia #bimembre #polyptoton</span>
     </td>
   </tr>
   <tr>
     <td>#anastrophe</td>
     <td>19</td>
     <td>
-      <span n="1242">#anastrophe</span>
-      <span n="3705">#anastrophe</span>
-      <span n="6310">#anastrophe</span>
-      <span n="7917">#anastrophe</span>
-      <span n="8983">#anastrophe</span>
-      <span n="9051">#anastrophe</span>
-      <span n="12625">#anastrophe</span>
-      <span n="13344">#anastrophe</span>
-      <span n="14925">#anastrophe</span>
-      <span n="15023">#anastrophe</span>
-      <span n="17379">#anastrophe</span>
-      <span n="20362">#anastrophe</span>
-      <span n="20854">#anastrophe</span>
-      <span n="27221">#anastrophe</span>
-      <span n="27513">#anastrophe</span>
-      <span n="30805">#anastrophe</span>
-      <span n="7137">#anastrophe #litotes</span>
-      <span n="1777">#bimembre #anaphora #anastrophe</span>
-      <span n="11253">#dicolon #synonymia #anaphora #anastrophe</span>
+      <span>
+        <b>1242</b>: #anastrophe</span>
+      <span>
+        <b>3705</b>: #anastrophe</span>
+      <span>
+        <b>6310</b>: #anastrophe</span>
+      <span>
+        <b>7917</b>: #anastrophe</span>
+      <span>
+        <b>8983</b>: #anastrophe</span>
+      <span>
+        <b>9051</b>: #anastrophe</span>
+      <span>
+        <b>12625</b>: #anastrophe</span>
+      <span>
+        <b>13344</b>: #anastrophe</span>
+      <span>
+        <b>14925</b>: #anastrophe</span>
+      <span>
+        <b>15023</b>: #anastrophe</span>
+      <span>
+        <b>17379</b>: #anastrophe</span>
+      <span>
+        <b>20362</b>: #anastrophe</span>
+      <span>
+        <b>20854</b>: #anastrophe</span>
+      <span>
+        <b>27221</b>: #anastrophe</span>
+      <span>
+        <b>27513</b>: #anastrophe</span>
+      <span>
+        <b>30805</b>: #anastrophe</span>
+      <span>
+        <b>7137</b>: #anastrophe #litotes</span>
+      <span>
+        <b>1777</b>: #bimembre #anaphora #anastrophe</span>
+      <span>
+        <b>11253</b>: #dicolon #synonymia #anaphora #anastrophe</span>
     </td>
   </tr>
   <tr>
     <td>#dicolon</td>
     <td>51</td>
     <td>
-      <span n="14506">#anaphora #asyndeton #dicolon #metaphora</span>
-      <span n="24196">#anaphora #dicolon</span>
-      <span n="11159">#anaphora #dicolon #asyndeton</span>
-      <span n="23810">#anaphora #dicolon #asyndeton</span>
-      <span n="12802">#anaphora #dicolon #gradatio #asyndeton</span>
-      <span n="24477">#anaphora #dicolon #parallelismus</span>
-      <span n="12137">#anaphora #dicolon #parallelismus #asyndeton</span>
-      <span n="8543">#anaphora #gradatio #dicolon #asyndeton</span>
-      <span n="13986">#asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
-      <span n="12464">#chiasmus #anaphora #dicolon #gradatio</span>
-      <span n="11504">#chiasmus #dicolon</span>
-      <span n="19111">#chiasmus #dicolon</span>
-      <span n="29756">#chiasmus #dicolon</span>
-      <span n="2850">#chiasmus #dicolon #anaphora</span>
-      <span n="31561">#chiasmus #dicolon #anaphora</span>
-      <span n="24086">#chiasmus #dicolon #anaphora #asyndeton</span>
-      <span n="19293">#chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
-      <span n="11911">#chiasmus #homoioteleuton #dicolon #asyndeton</span>
-      <span n="23402">#chiasmus #metaphora #dicolon</span>
-      <span n="29690">#chiasmus #pleonasmus #dicolon</span>
-      <span n="4371">#dicolon</span>
-      <span n="8598">#dicolon</span>
-      <span n="9316">#dicolon</span>
-      <span n="11682">#dicolon</span>
-      <span n="17753">#dicolon</span>
-      <span n="24932">#dicolon</span>
-      <span n="25110">#dicolon</span>
-      <span n="25372">#dicolon</span>
-      <span n="30033">#dicolon</span>
-      <span n="11819">#dicolon #anaphora</span>
-      <span n="11856">#dicolon #anaphora</span>
-      <span n="15268">#dicolon #anaphora #homoioteleuton</span>
-      <span n="25270">#dicolon #anaphora #parallelismus</span>
-      <span n="21428">#dicolon #asyndeton #polyptoton #parallelismus</span>
-      <span n="17815">#dicolon #epanalepsis</span>
-      <span n="24782">#dicolon #epistrophe</span>
-      <span n="18374">#dicolon #gradatio</span>
-      <span n="29184">#dicolon #homoioteleuton</span>
-      <span n="1900">#dicolon #homoioteleuton #parallelismus</span>
-      <span n="3499">#dicolon #parallelismus</span>
-      <span n="5954">#dicolon #parallelismus</span>
-      <span n="14053">#dicolon #parallelismus</span>
-      <span n="2095">#dicolon #parallelismus #poetice</span>
-      <span n="19582">#dicolon #polyptoton #asyndeton</span>
-      <span n="11253">#dicolon #synonymia #anaphora #anastrophe</span>
-      <span n="15989">#metaphora #chiasmus #dicolon</span>
-      <span n="1353">#parallelismus #dicolon #homoioteleuton</span>
-      <span n="5309">#polyptoton #dicolon #parallelismus</span>
-      <span n="22471">#probatio-testes #anaphora #dicolon</span>
-      <span n="29075">#synonymia #dicolon</span>
-      <span n="29935">#synonymia #dicolon</span>
+      <span>
+        <b>14506</b>: #anaphora #asyndeton #dicolon #metaphora</span>
+      <span>
+        <b>24196</b>: #anaphora #dicolon</span>
+      <span>
+        <b>11159</b>: #anaphora #dicolon #asyndeton</span>
+      <span>
+        <b>23810</b>: #anaphora #dicolon #asyndeton</span>
+      <span>
+        <b>12802</b>: #anaphora #dicolon #gradatio #asyndeton</span>
+      <span>
+        <b>24477</b>: #anaphora #dicolon #parallelismus</span>
+      <span>
+        <b>12137</b>: #anaphora #dicolon #parallelismus #asyndeton</span>
+      <span>
+        <b>8543</b>: #anaphora #gradatio #dicolon #asyndeton</span>
+      <span>
+        <b>13986</b>: #asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
+      <span>
+        <b>12464</b>: #chiasmus #anaphora #dicolon #gradatio</span>
+      <span>
+        <b>11504</b>: #chiasmus #dicolon</span>
+      <span>
+        <b>19111</b>: #chiasmus #dicolon</span>
+      <span>
+        <b>29756</b>: #chiasmus #dicolon</span>
+      <span>
+        <b>2850</b>: #chiasmus #dicolon #anaphora</span>
+      <span>
+        <b>31561</b>: #chiasmus #dicolon #anaphora</span>
+      <span>
+        <b>24086</b>: #chiasmus #dicolon #anaphora #asyndeton</span>
+      <span>
+        <b>19293</b>: #chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
+      <span>
+        <b>11911</b>: #chiasmus #homoioteleuton #dicolon #asyndeton</span>
+      <span>
+        <b>23402</b>: #chiasmus #metaphora #dicolon</span>
+      <span>
+        <b>29690</b>: #chiasmus #pleonasmus #dicolon</span>
+      <span>
+        <b>4371</b>: #dicolon</span>
+      <span>
+        <b>8598</b>: #dicolon</span>
+      <span>
+        <b>9316</b>: #dicolon</span>
+      <span>
+        <b>11682</b>: #dicolon</span>
+      <span>
+        <b>17753</b>: #dicolon</span>
+      <span>
+        <b>24932</b>: #dicolon</span>
+      <span>
+        <b>25110</b>: #dicolon</span>
+      <span>
+        <b>25372</b>: #dicolon</span>
+      <span>
+        <b>30033</b>: #dicolon</span>
+      <span>
+        <b>11819</b>: #dicolon #anaphora</span>
+      <span>
+        <b>11856</b>: #dicolon #anaphora</span>
+      <span>
+        <b>15268</b>: #dicolon #anaphora #homoioteleuton</span>
+      <span>
+        <b>25270</b>: #dicolon #anaphora #parallelismus</span>
+      <span>
+        <b>21428</b>: #dicolon #asyndeton #polyptoton #parallelismus</span>
+      <span>
+        <b>17815</b>: #dicolon #epanalepsis</span>
+      <span>
+        <b>24782</b>: #dicolon #epistrophe</span>
+      <span>
+        <b>18374</b>: #dicolon #gradatio</span>
+      <span>
+        <b>29184</b>: #dicolon #homoioteleuton</span>
+      <span>
+        <b>1900</b>: #dicolon #homoioteleuton #parallelismus</span>
+      <span>
+        <b>3499</b>: #dicolon #parallelismus</span>
+      <span>
+        <b>5954</b>: #dicolon #parallelismus</span>
+      <span>
+        <b>14053</b>: #dicolon #parallelismus</span>
+      <span>
+        <b>2095</b>: #dicolon #parallelismus #poetice</span>
+      <span>
+        <b>19582</b>: #dicolon #polyptoton #asyndeton</span>
+      <span>
+        <b>11253</b>: #dicolon #synonymia #anaphora #anastrophe</span>
+      <span>
+        <b>15989</b>: #metaphora #chiasmus #dicolon</span>
+      <span>
+        <b>1353</b>: #parallelismus #dicolon #homoioteleuton</span>
+      <span>
+        <b>5309</b>: #polyptoton #dicolon #parallelismus</span>
+      <span>
+        <b>22471</b>: #probatio-testes #anaphora #dicolon</span>
+      <span>
+        <b>29075</b>: #synonymia #dicolon</span>
+      <span>
+        <b>29935</b>: #synonymia #dicolon</span>
     </td>
   </tr>
   <tr>
     <td>#homoioteleuton</td>
     <td>13</td>
     <td>
-      <span n="5098">#antithesis #homoioteleuton</span>
-      <span n="13244">#bimembre #anaphora #homoioteleuton</span>
-      <span n="19534">#bimembre #anaphora #homoioteleuton</span>
-      <span n="28634">#bimembre #homoioteleuton #sonus</span>
-      <span n="11911">#chiasmus #homoioteleuton #dicolon #asyndeton</span>
-      <span n="15268">#dicolon #anaphora #homoioteleuton</span>
-      <span n="29184">#dicolon #homoioteleuton</span>
-      <span n="1900">#dicolon #homoioteleuton #parallelismus</span>
-      <span n="7160">#homoioteleuton #anaphora #bimembre</span>
-      <span n="12307">#homoioteleuton #bimembre #parallelismus</span>
-      <span n="1353">#parallelismus #dicolon #homoioteleuton</span>
-      <span n="26336">#personificatio #homoioteleuton #probatio-testes</span>
-      <span n="16384">#tricolon-crescens #homoioteleuton</span>
+      <span>
+        <b>5098</b>: #antithesis #homoioteleuton</span>
+      <span>
+        <b>13244</b>: #bimembre #anaphora #homoioteleuton</span>
+      <span>
+        <b>19534</b>: #bimembre #anaphora #homoioteleuton</span>
+      <span>
+        <b>28634</b>: #bimembre #homoioteleuton #sonus</span>
+      <span>
+        <b>11911</b>: #chiasmus #homoioteleuton #dicolon #asyndeton</span>
+      <span>
+        <b>15268</b>: #dicolon #anaphora #homoioteleuton</span>
+      <span>
+        <b>29184</b>: #dicolon #homoioteleuton</span>
+      <span>
+        <b>1900</b>: #dicolon #homoioteleuton #parallelismus</span>
+      <span>
+        <b>7160</b>: #homoioteleuton #anaphora #bimembre</span>
+      <span>
+        <b>12307</b>: #homoioteleuton #bimembre #parallelismus</span>
+      <span>
+        <b>1353</b>: #parallelismus #dicolon #homoioteleuton</span>
+      <span>
+        <b>26336</b>: #personificatio #homoioteleuton #probatio-testes</span>
+      <span>
+        <b>16384</b>: #tricolon-crescens #homoioteleuton</span>
     </td>
   </tr>
   <tr>
     <td>#METONYMIA</td>
     <td>12</td>
     <td>
-      <span n="1701">#abstractum #metonymia</span>
-      <span n="2010">#abstractum #metonymia</span>
-      <span n="2032">#abstractum #metonymia</span>
-      <span n="2107">#abstractum #metonymia</span>
-      <span n="2787">#abstractum #metonymia</span>
-      <span n="9395">#abstractum #metonymia</span>
-      <span n="1602">#abstractum #metonymia #synecdocha</span>
-      <span n="1531">#metonymia</span>
-      <span n="8406">#metonymia</span>
-      <span n="16092">#metonymia</span>
-      <span n="18437">#metonymia</span>
-      <span n="30289">#metonymia</span>
+      <span>
+        <b>1701</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2010</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2032</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2107</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2787</b>: #abstractum #metonymia</span>
+      <span>
+        <b>9395</b>: #abstractum #metonymia</span>
+      <span>
+        <b>1602</b>: #abstractum #metonymia #synecdocha</span>
+      <span>
+        <b>1531</b>: #metonymia</span>
+      <span>
+        <b>8406</b>: #metonymia</span>
+      <span>
+        <b>16092</b>: #metonymia</span>
+      <span>
+        <b>18437</b>: #metonymia</span>
+      <span>
+        <b>30289</b>: #metonymia</span>
     </td>
   </tr>
   <tr>
     <td>#ALLITERATIO</td>
     <td>52</td>
     <td>
-      <span n="1576">#alliteratio</span>
-      <span n="2790">#alliteratio</span>
-      <span n="2834">#alliteratio</span>
-      <span n="3403">#alliteratio</span>
-      <span n="4651">#alliteratio</span>
-      <span n="4739">#alliteratio</span>
-      <span n="4927">#alliteratio</span>
-      <span n="4982">#alliteratio</span>
-      <span n="6508">#alliteratio</span>
-      <span n="7260">#alliteratio</span>
-      <span n="7286">#alliteratio</span>
-      <span n="7940">#alliteratio</span>
-      <span n="8114">#alliteratio</span>
-      <span n="8642">#alliteratio</span>
-      <span n="8999">#alliteratio</span>
-      <span n="9448">#alliteratio</span>
-      <span n="12114">#alliteratio</span>
-      <span n="12738">#alliteratio</span>
-      <span n="14458">#alliteratio</span>
-      <span n="14714">#alliteratio</span>
-      <span n="14799">#alliteratio</span>
-      <span n="16778">#alliteratio</span>
-      <span n="16867">#alliteratio</span>
-      <span n="17320">#alliteratio</span>
-      <span n="17395">#alliteratio</span>
-      <span n="20590">#alliteratio</span>
-      <span n="20742">#alliteratio</span>
-      <span n="20880">#alliteratio</span>
-      <span n="21306">#alliteratio</span>
-      <span n="21545">#alliteratio</span>
-      <span n="24994">#alliteratio</span>
-      <span n="25342">#alliteratio</span>
-      <span n="25498">#alliteratio</span>
-      <span n="26312">#alliteratio</span>
-      <span n="26851">#alliteratio</span>
-      <span n="26969">#alliteratio</span>
-      <span n="27312">#alliteratio</span>
-      <span n="28293">#alliteratio</span>
-      <span n="28383">#alliteratio</span>
-      <span n="28855">#alliteratio</span>
-      <span n="30079">#alliteratio</span>
-      <span n="30463">#alliteratio</span>
-      <span n="30521">#alliteratio</span>
-      <span n="30654">#alliteratio</span>
-      <span n="30876">#alliteratio</span>
-      <span n="31226">#alliteratio</span>
-      <span n="31564">#alliteratio</span>
-      <span n="31888">#alliteratio</span>
-      <span n="32636">#alliteratio</span>
-      <span n="24762">#alliteratio #epistrophe #pleonasmus #bimembre</span>
-      <span n="28706">#alliteratio #sonus</span>
-      <span n="27990">#bimembre #alliteratio</span>
+      <span>
+        <b>1576</b>: #alliteratio</span>
+      <span>
+        <b>2790</b>: #alliteratio</span>
+      <span>
+        <b>2834</b>: #alliteratio</span>
+      <span>
+        <b>3403</b>: #alliteratio</span>
+      <span>
+        <b>4651</b>: #alliteratio</span>
+      <span>
+        <b>4739</b>: #alliteratio</span>
+      <span>
+        <b>4927</b>: #alliteratio</span>
+      <span>
+        <b>4982</b>: #alliteratio</span>
+      <span>
+        <b>6508</b>: #alliteratio</span>
+      <span>
+        <b>7260</b>: #alliteratio</span>
+      <span>
+        <b>7286</b>: #alliteratio</span>
+      <span>
+        <b>7940</b>: #alliteratio</span>
+      <span>
+        <b>8114</b>: #alliteratio</span>
+      <span>
+        <b>8642</b>: #alliteratio</span>
+      <span>
+        <b>8999</b>: #alliteratio</span>
+      <span>
+        <b>9448</b>: #alliteratio</span>
+      <span>
+        <b>12114</b>: #alliteratio</span>
+      <span>
+        <b>12738</b>: #alliteratio</span>
+      <span>
+        <b>14458</b>: #alliteratio</span>
+      <span>
+        <b>14714</b>: #alliteratio</span>
+      <span>
+        <b>14799</b>: #alliteratio</span>
+      <span>
+        <b>16778</b>: #alliteratio</span>
+      <span>
+        <b>16867</b>: #alliteratio</span>
+      <span>
+        <b>17320</b>: #alliteratio</span>
+      <span>
+        <b>17395</b>: #alliteratio</span>
+      <span>
+        <b>20590</b>: #alliteratio</span>
+      <span>
+        <b>20742</b>: #alliteratio</span>
+      <span>
+        <b>20880</b>: #alliteratio</span>
+      <span>
+        <b>21306</b>: #alliteratio</span>
+      <span>
+        <b>21545</b>: #alliteratio</span>
+      <span>
+        <b>24994</b>: #alliteratio</span>
+      <span>
+        <b>25342</b>: #alliteratio</span>
+      <span>
+        <b>25498</b>: #alliteratio</span>
+      <span>
+        <b>26312</b>: #alliteratio</span>
+      <span>
+        <b>26851</b>: #alliteratio</span>
+      <span>
+        <b>26969</b>: #alliteratio</span>
+      <span>
+        <b>27312</b>: #alliteratio</span>
+      <span>
+        <b>28293</b>: #alliteratio</span>
+      <span>
+        <b>28383</b>: #alliteratio</span>
+      <span>
+        <b>28855</b>: #alliteratio</span>
+      <span>
+        <b>30079</b>: #alliteratio</span>
+      <span>
+        <b>30463</b>: #alliteratio</span>
+      <span>
+        <b>30521</b>: #alliteratio</span>
+      <span>
+        <b>30654</b>: #alliteratio</span>
+      <span>
+        <b>30876</b>: #alliteratio</span>
+      <span>
+        <b>31226</b>: #alliteratio</span>
+      <span>
+        <b>31564</b>: #alliteratio</span>
+      <span>
+        <b>31888</b>: #alliteratio</span>
+      <span>
+        <b>32636</b>: #alliteratio</span>
+      <span>
+        <b>24762</b>: #alliteratio #epistrophe #pleonasmus #bimembre</span>
+      <span>
+        <b>28706</b>: #alliteratio #sonus</span>
+      <span>
+        <b>27990</b>: #bimembre #alliteratio</span>
     </td>
   </tr>
   <tr>
     <td>#METAPHORA</td>
     <td>87</td>
     <td>
-      <span n="14506">#anaphora #asyndeton #dicolon #metaphora</span>
-      <span n="19293">#chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
-      <span n="23402">#chiasmus #metaphora #dicolon</span>
-      <span n="6470">#hyperbaton #metaphora</span>
-      <span n="9648">#hyperbaton #metaphora</span>
-      <span n="14294">#hyperbaton #metaphora</span>
-      <span n="21161">#hyperbaton #metaphora</span>
-      <span n="23411">#hyperbaton #metaphora</span>
-      <span n="28235">#hyperbaton #metaphora</span>
-      <span n="29545">#hyperbaton #metaphora</span>
-      <span n="10796">#hyperbaton #metaphora #personificatio</span>
-      <span n="1903">#metaphora</span>
-      <span n="2098">#metaphora</span>
-      <span n="2134">#metaphora</span>
-      <span n="3022">#metaphora</span>
-      <span n="3132">#metaphora</span>
-      <span n="4502">#metaphora</span>
-      <span n="4762">#metaphora</span>
-      <span n="5050">#metaphora</span>
-      <span n="5269">#metaphora</span>
-      <span n="5509">#metaphora</span>
-      <span n="5732">#metaphora</span>
-      <span n="6069">#metaphora</span>
-      <span n="6652">#metaphora</span>
-      <span n="6942">#metaphora</span>
-      <span n="7013">#metaphora</span>
-      <span n="7731">#metaphora</span>
-      <span n="9120">#metaphora</span>
-      <span n="9150">#metaphora</span>
-      <span n="9425">#metaphora</span>
-      <span n="9973">#metaphora</span>
-      <span n="9989">#metaphora</span>
-      <span n="10971">#metaphora</span>
-      <span n="11506">#metaphora</span>
-      <span n="11737">#metaphora</span>
-      <span n="12715">#metaphora</span>
-      <span n="13282">#metaphora</span>
-      <span n="14094">#metaphora</span>
-      <span n="14182">#metaphora</span>
-      <span n="14244">#metaphora</span>
-      <span n="14748">#metaphora</span>
-      <span n="15053">#metaphora</span>
-      <span n="16387">#metaphora</span>
-      <span n="16683">#metaphora</span>
-      <span n="16819">#metaphora</span>
-      <span n="17207">#metaphora</span>
-      <span n="17254">#metaphora</span>
-      <span n="17447">#metaphora</span>
-      <span n="17626">#metaphora</span>
-      <span n="18240">#metaphora</span>
-      <span n="18414">#metaphora</span>
-      <span n="18716">#metaphora</span>
-      <span n="18718">#metaphora</span>
-      <span n="19114">#metaphora</span>
-      <span n="19238">#metaphora</span>
-      <span n="19967">#metaphora</span>
-      <span n="20225">#metaphora</span>
-      <span n="22322">#metaphora</span>
-      <span n="24319">#metaphora</span>
-      <span n="25637">#metaphora</span>
-      <span n="27604">#metaphora</span>
-      <span n="27685">#metaphora</span>
-      <span n="27813">#metaphora</span>
-      <span n="28029">#metaphora</span>
-      <span n="28456">#metaphora</span>
-      <span n="28506">#metaphora</span>
-      <span n="29804">#metaphora</span>
-      <span n="29964">#metaphora</span>
-      <span n="30150">#metaphora</span>
-      <span n="31904">#metaphora</span>
-      <span n="23658">#metaphora #antithesis</span>
-      <span n="29476">#metaphora #bimembre</span>
-      <span n="15989">#metaphora #chiasmus #dicolon</span>
-      <span n="19359">#metaphora #hyperbole</span>
-      <span n="13609">#metaphora #parenthesis</span>
-      <span n="28697">#metaphora #personificatio</span>
-      <span n="1599">#metaphora #poetice</span>
-      <span n="16226">#metaphora #poetice</span>
-      <span n="16274">#metaphora #poetice</span>
-      <span n="16315">#metaphora #poetice</span>
-      <span n="16973">#metaphora #poetice</span>
-      <span n="14564">#metaphora #probatio-signum</span>
-      <span n="27479">#metaphora-christiana</span>
-      <span n="27547">#metaphora-christiana</span>
-      <span n="31061">#pleonasmus #metaphora #poetice</span>
-      <span n="29350">#synonymia #anaphora #bimembre #personificatio #metaphora</span>
-      <span n="29193">#synonymia #metaphora #bimembre</span>
+      <span>
+        <b>14506</b>: #anaphora #asyndeton #dicolon #metaphora</span>
+      <span>
+        <b>19293</b>: #chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
+      <span>
+        <b>23402</b>: #chiasmus #metaphora #dicolon</span>
+      <span>
+        <b>6470</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>9648</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>14294</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>21161</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>23411</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>28235</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>29545</b>: #hyperbaton #metaphora</span>
+      <span>
+        <b>10796</b>: #hyperbaton #metaphora #personificatio</span>
+      <span>
+        <b>1903</b>: #metaphora</span>
+      <span>
+        <b>2098</b>: #metaphora</span>
+      <span>
+        <b>2134</b>: #metaphora</span>
+      <span>
+        <b>3022</b>: #metaphora</span>
+      <span>
+        <b>3132</b>: #metaphora</span>
+      <span>
+        <b>4502</b>: #metaphora</span>
+      <span>
+        <b>4762</b>: #metaphora</span>
+      <span>
+        <b>5050</b>: #metaphora</span>
+      <span>
+        <b>5269</b>: #metaphora</span>
+      <span>
+        <b>5509</b>: #metaphora</span>
+      <span>
+        <b>5732</b>: #metaphora</span>
+      <span>
+        <b>6069</b>: #metaphora</span>
+      <span>
+        <b>6652</b>: #metaphora</span>
+      <span>
+        <b>6942</b>: #metaphora</span>
+      <span>
+        <b>7013</b>: #metaphora</span>
+      <span>
+        <b>7731</b>: #metaphora</span>
+      <span>
+        <b>9120</b>: #metaphora</span>
+      <span>
+        <b>9150</b>: #metaphora</span>
+      <span>
+        <b>9425</b>: #metaphora</span>
+      <span>
+        <b>9973</b>: #metaphora</span>
+      <span>
+        <b>9989</b>: #metaphora</span>
+      <span>
+        <b>10971</b>: #metaphora</span>
+      <span>
+        <b>11506</b>: #metaphora</span>
+      <span>
+        <b>11737</b>: #metaphora</span>
+      <span>
+        <b>12715</b>: #metaphora</span>
+      <span>
+        <b>13282</b>: #metaphora</span>
+      <span>
+        <b>14094</b>: #metaphora</span>
+      <span>
+        <b>14182</b>: #metaphora</span>
+      <span>
+        <b>14244</b>: #metaphora</span>
+      <span>
+        <b>14748</b>: #metaphora</span>
+      <span>
+        <b>15053</b>: #metaphora</span>
+      <span>
+        <b>16387</b>: #metaphora</span>
+      <span>
+        <b>16683</b>: #metaphora</span>
+      <span>
+        <b>16819</b>: #metaphora</span>
+      <span>
+        <b>17207</b>: #metaphora</span>
+      <span>
+        <b>17254</b>: #metaphora</span>
+      <span>
+        <b>17447</b>: #metaphora</span>
+      <span>
+        <b>17626</b>: #metaphora</span>
+      <span>
+        <b>18240</b>: #metaphora</span>
+      <span>
+        <b>18414</b>: #metaphora</span>
+      <span>
+        <b>18716</b>: #metaphora</span>
+      <span>
+        <b>18718</b>: #metaphora</span>
+      <span>
+        <b>19114</b>: #metaphora</span>
+      <span>
+        <b>19238</b>: #metaphora</span>
+      <span>
+        <b>19967</b>: #metaphora</span>
+      <span>
+        <b>20225</b>: #metaphora</span>
+      <span>
+        <b>22322</b>: #metaphora</span>
+      <span>
+        <b>24319</b>: #metaphora</span>
+      <span>
+        <b>25637</b>: #metaphora</span>
+      <span>
+        <b>27604</b>: #metaphora</span>
+      <span>
+        <b>27685</b>: #metaphora</span>
+      <span>
+        <b>27813</b>: #metaphora</span>
+      <span>
+        <b>28029</b>: #metaphora</span>
+      <span>
+        <b>28456</b>: #metaphora</span>
+      <span>
+        <b>28506</b>: #metaphora</span>
+      <span>
+        <b>29804</b>: #metaphora</span>
+      <span>
+        <b>29964</b>: #metaphora</span>
+      <span>
+        <b>30150</b>: #metaphora</span>
+      <span>
+        <b>31904</b>: #metaphora</span>
+      <span>
+        <b>23658</b>: #metaphora #antithesis</span>
+      <span>
+        <b>29476</b>: #metaphora #bimembre</span>
+      <span>
+        <b>15989</b>: #metaphora #chiasmus #dicolon</span>
+      <span>
+        <b>19359</b>: #metaphora #hyperbole</span>
+      <span>
+        <b>13609</b>: #metaphora #parenthesis</span>
+      <span>
+        <b>28697</b>: #metaphora #personificatio</span>
+      <span>
+        <b>1599</b>: #metaphora #poetice</span>
+      <span>
+        <b>16226</b>: #metaphora #poetice</span>
+      <span>
+        <b>16274</b>: #metaphora #poetice</span>
+      <span>
+        <b>16315</b>: #metaphora #poetice</span>
+      <span>
+        <b>16973</b>: #metaphora #poetice</span>
+      <span>
+        <b>14564</b>: #metaphora #probatio-signum</span>
+      <span>
+        <b>27479</b>: #metaphora-christiana</span>
+      <span>
+        <b>27547</b>: #metaphora-christiana</span>
+      <span>
+        <b>31061</b>: #pleonasmus #metaphora #poetice</span>
+      <span>
+        <b>29350</b>: #synonymia #anaphora #bimembre #personificatio #metaphora</span>
+      <span>
+        <b>29193</b>: #synonymia #metaphora #bimembre</span>
     </td>
   </tr>
   <tr>
     <td>#poetice</td>
     <td>14</td>
     <td>
-      <span n="2095">#dicolon #parallelismus #poetice</span>
-      <span n="1599">#metaphora #poetice</span>
-      <span n="16226">#metaphora #poetice</span>
-      <span n="16274">#metaphora #poetice</span>
-      <span n="16315">#metaphora #poetice</span>
-      <span n="16973">#metaphora #poetice</span>
-      <span n="31061">#pleonasmus #metaphora #poetice</span>
-      <span n="5592">#poetice</span>
-      <span n="8335">#poetice</span>
-      <span n="12203">#poetice</span>
-      <span n="12592">#poetice</span>
-      <span n="20560">#poetice</span>
-      <span n="20385">#poetice #hyperbaton</span>
-      <span n="1852">#synecdocha #abstractum #personificatio #poetice</span>
+      <span>
+        <b>2095</b>: #dicolon #parallelismus #poetice</span>
+      <span>
+        <b>1599</b>: #metaphora #poetice</span>
+      <span>
+        <b>16226</b>: #metaphora #poetice</span>
+      <span>
+        <b>16274</b>: #metaphora #poetice</span>
+      <span>
+        <b>16315</b>: #metaphora #poetice</span>
+      <span>
+        <b>16973</b>: #metaphora #poetice</span>
+      <span>
+        <b>31061</b>: #pleonasmus #metaphora #poetice</span>
+      <span>
+        <b>5592</b>: #poetice</span>
+      <span>
+        <b>8335</b>: #poetice</span>
+      <span>
+        <b>12203</b>: #poetice</span>
+      <span>
+        <b>12592</b>: #poetice</span>
+      <span>
+        <b>20560</b>: #poetice</span>
+      <span>
+        <b>20385</b>: #poetice #hyperbaton</span>
+      <span>
+        <b>1852</b>: #synecdocha #abstractum #personificatio #poetice</span>
     </td>
   </tr>
   <tr>
     <td>#abstractum</td>
     <td>9</td>
     <td>
-      <span n="1701">#abstractum #metonymia</span>
-      <span n="2010">#abstractum #metonymia</span>
-      <span n="2032">#abstractum #metonymia</span>
-      <span n="2107">#abstractum #metonymia</span>
-      <span n="2787">#abstractum #metonymia</span>
-      <span n="9395">#abstractum #metonymia</span>
-      <span n="1602">#abstractum #metonymia #synecdocha</span>
-      <span n="29424">#hyperbaton #abstractum</span>
-      <span n="1852">#synecdocha #abstractum #personificatio #poetice</span>
+      <span>
+        <b>1701</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2010</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2032</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2107</b>: #abstractum #metonymia</span>
+      <span>
+        <b>2787</b>: #abstractum #metonymia</span>
+      <span>
+        <b>9395</b>: #abstractum #metonymia</span>
+      <span>
+        <b>1602</b>: #abstractum #metonymia #synecdocha</span>
+      <span>
+        <b>29424</b>: #hyperbaton #abstractum</span>
+      <span>
+        <b>1852</b>: #synecdocha #abstractum #personificatio #poetice</span>
     </td>
   </tr>
   <tr>
     <td>#chiasmus</td>
     <td>31</td>
     <td>
-      <span n="13986">#asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
-      <span n="28974">#bimembre #anaphora #chiasmus #parallelismus</span>
-      <span n="7960">#bimembre #chiasmus</span>
-      <span n="9117">#bimembre #chiasmus</span>
-      <span n="18837">#bimembre #chiasmus</span>
-      <span n="1643">#chiasmus</span>
-      <span n="1681">#chiasmus</span>
-      <span n="1990">#chiasmus</span>
-      <span n="2030">#chiasmus</span>
-      <span n="13013">#chiasmus</span>
-      <span n="24341">#chiasmus</span>
-      <span n="24894">#chiasmus</span>
-      <span n="25568">#chiasmus</span>
-      <span n="27682">#chiasmus #anaphora #asyndeton</span>
-      <span n="12464">#chiasmus #anaphora #dicolon #gradatio</span>
-      <span n="32528">#chiasmus #antithesis</span>
-      <span n="20005">#chiasmus #asyndeton #bimembre</span>
-      <span n="12200">#chiasmus #bimembre #asyndeton</span>
-      <span n="11504">#chiasmus #dicolon</span>
-      <span n="19111">#chiasmus #dicolon</span>
-      <span n="29756">#chiasmus #dicolon</span>
-      <span n="2850">#chiasmus #dicolon #anaphora</span>
-      <span n="31561">#chiasmus #dicolon #anaphora</span>
-      <span n="24086">#chiasmus #dicolon #anaphora #asyndeton</span>
-      <span n="19293">#chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
-      <span n="1822">#chiasmus #exclamatio</span>
-      <span n="11911">#chiasmus #homoioteleuton #dicolon #asyndeton</span>
-      <span n="23402">#chiasmus #metaphora #dicolon</span>
-      <span n="32037">#chiasmus #parallelismus #anaphora</span>
-      <span n="29690">#chiasmus #pleonasmus #dicolon</span>
-      <span n="15989">#metaphora #chiasmus #dicolon</span>
+      <span>
+        <b>13986</b>: #asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
+      <span>
+        <b>28974</b>: #bimembre #anaphora #chiasmus #parallelismus</span>
+      <span>
+        <b>7960</b>: #bimembre #chiasmus</span>
+      <span>
+        <b>9117</b>: #bimembre #chiasmus</span>
+      <span>
+        <b>18837</b>: #bimembre #chiasmus</span>
+      <span>
+        <b>1643</b>: #chiasmus</span>
+      <span>
+        <b>1681</b>: #chiasmus</span>
+      <span>
+        <b>1990</b>: #chiasmus</span>
+      <span>
+        <b>2030</b>: #chiasmus</span>
+      <span>
+        <b>13013</b>: #chiasmus</span>
+      <span>
+        <b>24341</b>: #chiasmus</span>
+      <span>
+        <b>24894</b>: #chiasmus</span>
+      <span>
+        <b>25568</b>: #chiasmus</span>
+      <span>
+        <b>27682</b>: #chiasmus #anaphora #asyndeton</span>
+      <span>
+        <b>12464</b>: #chiasmus #anaphora #dicolon #gradatio</span>
+      <span>
+        <b>32528</b>: #chiasmus #antithesis</span>
+      <span>
+        <b>20005</b>: #chiasmus #asyndeton #bimembre</span>
+      <span>
+        <b>12200</b>: #chiasmus #bimembre #asyndeton</span>
+      <span>
+        <b>11504</b>: #chiasmus #dicolon</span>
+      <span>
+        <b>19111</b>: #chiasmus #dicolon</span>
+      <span>
+        <b>29756</b>: #chiasmus #dicolon</span>
+      <span>
+        <b>2850</b>: #chiasmus #dicolon #anaphora</span>
+      <span>
+        <b>31561</b>: #chiasmus #dicolon #anaphora</span>
+      <span>
+        <b>24086</b>: #chiasmus #dicolon #anaphora #asyndeton</span>
+      <span>
+        <b>19293</b>: #chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
+      <span>
+        <b>1822</b>: #chiasmus #exclamatio</span>
+      <span>
+        <b>11911</b>: #chiasmus #homoioteleuton #dicolon #asyndeton</span>
+      <span>
+        <b>23402</b>: #chiasmus #metaphora #dicolon</span>
+      <span>
+        <b>32037</b>: #chiasmus #parallelismus #anaphora</span>
+      <span>
+        <b>29690</b>: #chiasmus #pleonasmus #dicolon</span>
+      <span>
+        <b>15989</b>: #metaphora #chiasmus #dicolon</span>
     </td>
   </tr>
   <tr>
     <td>#EXCLAMATIO</td>
     <td>3</td>
     <td>
-      <span n="13986">#asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
-      <span n="1822">#chiasmus #exclamatio</span>
-      <span n="31991">#exclamatio</span>
+      <span>
+        <b>13986</b>: #asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
+      <span>
+        <b>1822</b>: #chiasmus #exclamatio</span>
+      <span>
+        <b>31991</b>: #exclamatio</span>
     </td>
   </tr>
   <tr>
     <td>#personificatio</td>
     <td>12</td>
     <td>
-      <span n="10796">#hyperbaton #metaphora #personificatio</span>
-      <span n="28697">#metaphora #personificatio</span>
-      <span n="2313">#personificatio</span>
-      <span n="19044">#personificatio</span>
-      <span n="27201">#personificatio</span>
-      <span n="26336">#personificatio #homoioteleuton #probatio-testes</span>
-      <span n="25191">#personificatio #probatio-testes</span>
-      <span n="25339">#personificatio #probatio-testes</span>
-      <span n="25443">#personificatio #probatio-testes</span>
-      <span n="25689">#personificatio #probatio-testes</span>
-      <span n="1852">#synecdocha #abstractum #personificatio #poetice</span>
-      <span n="29350">#synonymia #anaphora #bimembre #personificatio #metaphora</span>
+      <span>
+        <b>10796</b>: #hyperbaton #metaphora #personificatio</span>
+      <span>
+        <b>28697</b>: #metaphora #personificatio</span>
+      <span>
+        <b>2313</b>: #personificatio</span>
+      <span>
+        <b>19044</b>: #personificatio</span>
+      <span>
+        <b>27201</b>: #personificatio</span>
+      <span>
+        <b>26336</b>: #personificatio #homoioteleuton #probatio-testes</span>
+      <span>
+        <b>25191</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>25339</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>25443</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>25689</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>1852</b>: #synecdocha #abstractum #personificatio #poetice</span>
+      <span>
+        <b>29350</b>: #synonymia #anaphora #bimembre #personificatio #metaphora</span>
     </td>
   </tr>
   <tr>
     <td>#SYNONYMIA</td>
     <td>28</td>
     <td>
-      <span n="6333">#anaphora #bimembre #synonymia</span>
-      <span n="9475">#anaphora #synonymia #bimembre</span>
-      <span n="28167">#anaphora #synonymia #bimembre</span>
-      <span n="9217">#bimembre #anaphora #synonymia</span>
-      <span n="29641">#bimembre #anaphora #synonymia</span>
-      <span n="2558">#bimembre #synonymia</span>
-      <span n="6144">#bimembre #synonymia</span>
-      <span n="9859">#bimembre #synonymia</span>
-      <span n="10924">#bimembre #synonymia</span>
-      <span n="12946">#bimembre #synonymia</span>
-      <span n="15890">#bimembre #synonymia</span>
-      <span n="15920">#bimembre #synonymia</span>
-      <span n="17891">#bimembre #synonymia</span>
-      <span n="19053">#bimembre #synonymia</span>
-      <span n="20931">#bimembre #synonymia</span>
-      <span n="29161">#bimembre #synonymia</span>
-      <span n="29274">#bimembre #synonymia</span>
-      <span n="11253">#dicolon #synonymia #anaphora #anastrophe</span>
-      <span n="29582">#pleonasmus #synonymia #anaphora #bimembre</span>
-      <span n="3702">#pleonasmus #synonymia #bimembre</span>
-      <span n="3761">#pleonasmus #synonymia #bimembre</span>
-      <span n="2322">#synonymia</span>
-      <span n="30848">#synonymia</span>
-      <span n="29350">#synonymia #anaphora #bimembre #personificatio #metaphora</span>
-      <span n="29075">#synonymia #dicolon</span>
-      <span n="29935">#synonymia #dicolon</span>
-      <span n="29193">#synonymia #metaphora #bimembre</span>
-      <span n="3664">#synonymia #pleonasmus #bimembre</span>
+      <span>
+        <b>6333</b>: #anaphora #bimembre #synonymia</span>
+      <span>
+        <b>9475</b>: #anaphora #synonymia #bimembre</span>
+      <span>
+        <b>28167</b>: #anaphora #synonymia #bimembre</span>
+      <span>
+        <b>9217</b>: #bimembre #anaphora #synonymia</span>
+      <span>
+        <b>29641</b>: #bimembre #anaphora #synonymia</span>
+      <span>
+        <b>2558</b>: #bimembre #synonymia</span>
+      <span>
+        <b>6144</b>: #bimembre #synonymia</span>
+      <span>
+        <b>9859</b>: #bimembre #synonymia</span>
+      <span>
+        <b>10924</b>: #bimembre #synonymia</span>
+      <span>
+        <b>12946</b>: #bimembre #synonymia</span>
+      <span>
+        <b>15890</b>: #bimembre #synonymia</span>
+      <span>
+        <b>15920</b>: #bimembre #synonymia</span>
+      <span>
+        <b>17891</b>: #bimembre #synonymia</span>
+      <span>
+        <b>19053</b>: #bimembre #synonymia</span>
+      <span>
+        <b>20931</b>: #bimembre #synonymia</span>
+      <span>
+        <b>29161</b>: #bimembre #synonymia</span>
+      <span>
+        <b>29274</b>: #bimembre #synonymia</span>
+      <span>
+        <b>11253</b>: #dicolon #synonymia #anaphora #anastrophe</span>
+      <span>
+        <b>29582</b>: #pleonasmus #synonymia #anaphora #bimembre</span>
+      <span>
+        <b>3702</b>: #pleonasmus #synonymia #bimembre</span>
+      <span>
+        <b>3761</b>: #pleonasmus #synonymia #bimembre</span>
+      <span>
+        <b>2322</b>: #synonymia</span>
+      <span>
+        <b>30848</b>: #synonymia</span>
+      <span>
+        <b>29350</b>: #synonymia #anaphora #bimembre #personificatio #metaphora</span>
+      <span>
+        <b>29075</b>: #synonymia #dicolon</span>
+      <span>
+        <b>29935</b>: #synonymia #dicolon</span>
+      <span>
+        <b>29193</b>: #synonymia #metaphora #bimembre</span>
+      <span>
+        <b>3664</b>: #synonymia #pleonasmus #bimembre</span>
     </td>
   </tr>
   <tr>
     <td>#epanalepsis</td>
     <td>5</td>
     <td>
-      <span n="17815">#dicolon #epanalepsis</span>
-      <span n="19927">#epanalepsis</span>
-      <span n="2495">#epanalepsis #diacope</span>
-      <span n="32000">#epanalepsis #diacope</span>
-      <span n="32582">#epanalepsis #distinctio</span>
+      <span>
+        <b>17815</b>: #dicolon #epanalepsis</span>
+      <span>
+        <b>19927</b>: #epanalepsis</span>
+      <span>
+        <b>2495</b>: #epanalepsis #diacope</span>
+      <span>
+        <b>32000</b>: #epanalepsis #diacope</span>
+      <span>
+        <b>32582</b>: #epanalepsis #distinctio</span>
     </td>
   </tr>
   <tr>
     <td>#DIACOPE</td>
     <td>2</td>
     <td>
-      <span n="2495">#epanalepsis #diacope</span>
-      <span n="32000">#epanalepsis #diacope</span>
+      <span>
+        <b>2495</b>: #epanalepsis #diacope</span>
+      <span>
+        <b>32000</b>: #epanalepsis #diacope</span>
     </td>
   </tr>
   <tr>
     <td>#pleonasmus</td>
     <td>12</td>
     <td>
-      <span n="24762">#alliteratio #epistrophe #pleonasmus #bimembre</span>
-      <span n="30768">#bimembre #pleonasmus</span>
-      <span n="29690">#chiasmus #pleonasmus #dicolon</span>
-      <span n="23660">#pleonasmus</span>
-      <span n="24059">#pleonasmus</span>
-      <span n="31307">#pleonasmus</span>
-      <span n="31061">#pleonasmus #metaphora #poetice</span>
-      <span n="29582">#pleonasmus #synonymia #anaphora #bimembre</span>
-      <span n="3702">#pleonasmus #synonymia #bimembre</span>
-      <span n="3761">#pleonasmus #synonymia #bimembre</span>
-      <span n="3664">#synonymia #pleonasmus #bimembre</span>
-      <span n="24162">#tricolon-crescens #pleonasmus</span>
+      <span>
+        <b>24762</b>: #alliteratio #epistrophe #pleonasmus #bimembre</span>
+      <span>
+        <b>30768</b>: #bimembre #pleonasmus</span>
+      <span>
+        <b>29690</b>: #chiasmus #pleonasmus #dicolon</span>
+      <span>
+        <b>23660</b>: #pleonasmus</span>
+      <span>
+        <b>24059</b>: #pleonasmus</span>
+      <span>
+        <b>31307</b>: #pleonasmus</span>
+      <span>
+        <b>31061</b>: #pleonasmus #metaphora #poetice</span>
+      <span>
+        <b>29582</b>: #pleonasmus #synonymia #anaphora #bimembre</span>
+      <span>
+        <b>3702</b>: #pleonasmus #synonymia #bimembre</span>
+      <span>
+        <b>3761</b>: #pleonasmus #synonymia #bimembre</span>
+      <span>
+        <b>3664</b>: #synonymia #pleonasmus #bimembre</span>
+      <span>
+        <b>24162</b>: #tricolon-crescens #pleonasmus</span>
     </td>
   </tr>
   <tr>
     <td>#aversio</td>
     <td>3</td>
     <td>
-      <span n="3885">#aversio</span>
-      <span n="24562">#aversio</span>
-      <span n="23345">#aversio #praeteritio</span>
+      <span>
+        <b>3885</b>: #aversio</span>
+      <span>
+        <b>24562</b>: #aversio</span>
+      <span>
+        <b>23345</b>: #aversio #praeteritio</span>
     </td>
   </tr>
   <tr>
     <td>#parenthesis</td>
     <td>12</td>
     <td>
-      <span n="30563">#hyperbaton #parenthesis</span>
-      <span n="13609">#metaphora #parenthesis</span>
-      <span n="5282">#parenthesis</span>
-      <span n="5895">#parenthesis</span>
-      <span n="10582">#parenthesis</span>
-      <span n="11644">#parenthesis</span>
-      <span n="12427">#parenthesis</span>
-      <span n="16072">#parenthesis</span>
-      <span n="20177">#parenthesis</span>
-      <span n="26882">#parenthesis</span>
-      <span n="31276">#parenthesis</span>
-      <span n="4124">#parenthesis #praeteritio</span>
+      <span>
+        <b>30563</b>: #hyperbaton #parenthesis</span>
+      <span>
+        <b>13609</b>: #metaphora #parenthesis</span>
+      <span>
+        <b>5282</b>: #parenthesis</span>
+      <span>
+        <b>5895</b>: #parenthesis</span>
+      <span>
+        <b>10582</b>: #parenthesis</span>
+      <span>
+        <b>11644</b>: #parenthesis</span>
+      <span>
+        <b>12427</b>: #parenthesis</span>
+      <span>
+        <b>16072</b>: #parenthesis</span>
+      <span>
+        <b>20177</b>: #parenthesis</span>
+      <span>
+        <b>26882</b>: #parenthesis</span>
+      <span>
+        <b>31276</b>: #parenthesis</span>
+      <span>
+        <b>4124</b>: #parenthesis #praeteritio</span>
     </td>
   </tr>
   <tr>
     <td>#praeteritio</td>
     <td>3</td>
     <td>
-      <span n="23345">#aversio #praeteritio</span>
-      <span n="4124">#parenthesis #praeteritio</span>
-      <span n="23600">#praeteritio</span>
+      <span>
+        <b>23345</b>: #aversio #praeteritio</span>
+      <span>
+        <b>4124</b>: #parenthesis #praeteritio</span>
+      <span>
+        <b>23600</b>: #praeteritio</span>
     </td>
   </tr>
   <tr>
     <td>#enthymema</td>
     <td>6</td>
     <td>
-      <span n="10263">#argumentum #enthymema</span>
-      <span n="17623">#argumentum #enthymema</span>
-      <span n="32498">#argumentum #enthymema</span>
-      <span n="4138">#comparatio #enthymema</span>
-      <span n="14671">#enthymema</span>
-      <span n="29880">#enthymema</span>
+      <span>
+        <b>10263</b>: #argumentum #enthymema</span>
+      <span>
+        <b>17623</b>: #argumentum #enthymema</span>
+      <span>
+        <b>32498</b>: #argumentum #enthymema</span>
+      <span>
+        <b>4138</b>: #comparatio #enthymema</span>
+      <span>
+        <b>14671</b>: #enthymema</span>
+      <span>
+        <b>29880</b>: #enthymema</span>
     </td>
   </tr>
   <tr>
     <td>#transitio</td>
     <td>2</td>
     <td>
-      <span n="24585">#correctio #transitio</span>
-      <span n="4296">#transitio</span>
+      <span>
+        <b>24585</b>: #correctio #transitio</span>
+      <span>
+        <b>4296</b>: #transitio</span>
     </td>
   </tr>
   <tr>
     <td>#TRICOLON-CRESCENS</td>
     <td>12</td>
     <td>
-      <span n="18906">#anaphora #tricolon-crescens #asyndeton</span>
-      <span n="22526">#anaphora #tricolon-crescens #asyndeton</span>
-      <span n="5805">#anaphora #tricolon-crescens #gradatio</span>
-      <span n="23481">#anaphora #tricolon-crescens #percursio</span>
-      <span n="10787">#probatio-signum #tricolon-crescens</span>
-      <span n="16769">#tricolon-crescens</span>
-      <span n="24165">#tricolon-crescens</span>
-      <span n="16203">#tricolon-crescens #anaphora #asyndeton</span>
-      <span n="24393">#tricolon-crescens #asyndeton</span>
-      <span n="14328">#tricolon-crescens #correctio</span>
-      <span n="16384">#tricolon-crescens #homoioteleuton</span>
-      <span n="24162">#tricolon-crescens #pleonasmus</span>
+      <span>
+        <b>18906</b>: #anaphora #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>22526</b>: #anaphora #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>5805</b>: #anaphora #tricolon-crescens #gradatio</span>
+      <span>
+        <b>23481</b>: #anaphora #tricolon-crescens #percursio</span>
+      <span>
+        <b>10787</b>: #probatio-signum #tricolon-crescens</span>
+      <span>
+        <b>16769</b>: #tricolon-crescens</span>
+      <span>
+        <b>24165</b>: #tricolon-crescens</span>
+      <span>
+        <b>16203</b>: #tricolon-crescens #anaphora #asyndeton</span>
+      <span>
+        <b>24393</b>: #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>14328</b>: #tricolon-crescens #correctio</span>
+      <span>
+        <b>16384</b>: #tricolon-crescens #homoioteleuton</span>
+      <span>
+        <b>24162</b>: #tricolon-crescens #pleonasmus</span>
     </td>
   </tr>
   <tr>
     <td>#GRADATIO</td>
     <td>6</td>
     <td>
-      <span n="12802">#anaphora #dicolon #gradatio #asyndeton</span>
-      <span n="8543">#anaphora #gradatio #dicolon #asyndeton</span>
-      <span n="5805">#anaphora #tricolon-crescens #gradatio</span>
-      <span n="26169">#bimembre #gradatio</span>
-      <span n="12464">#chiasmus #anaphora #dicolon #gradatio</span>
-      <span n="18374">#dicolon #gradatio</span>
+      <span>
+        <b>12802</b>: #anaphora #dicolon #gradatio #asyndeton</span>
+      <span>
+        <b>8543</b>: #anaphora #gradatio #dicolon #asyndeton</span>
+      <span>
+        <b>5805</b>: #anaphora #tricolon-crescens #gradatio</span>
+      <span>
+        <b>26169</b>: #bimembre #gradatio</span>
+      <span>
+        <b>12464</b>: #chiasmus #anaphora #dicolon #gradatio</span>
+      <span>
+        <b>18374</b>: #dicolon #gradatio</span>
     </td>
   </tr>
   <tr>
     <td>#percursio</td>
     <td>2</td>
     <td>
-      <span n="23481">#anaphora #tricolon-crescens #percursio</span>
-      <span n="6730">#percursio</span>
+      <span>
+        <b>23481</b>: #anaphora #tricolon-crescens #percursio</span>
+      <span>
+        <b>6730</b>: #percursio</span>
     </td>
   </tr>
   <tr>
     <td>#SIMILE</td>
     <td>2</td>
     <td>
-      <span n="6962">#simile</span>
-      <span n="24271">#simile</span>
+      <span>
+        <b>6962</b>: #simile</span>
+      <span>
+        <b>24271</b>: #simile</span>
     </td>
   </tr>
   <tr>
     <td>#probatio-testes</td>
     <td>15</td>
     <td>
-      <span n="13136">#interrogatio #probatio-testes</span>
-      <span n="26336">#personificatio #homoioteleuton #probatio-testes</span>
-      <span n="25191">#personificatio #probatio-testes</span>
-      <span n="25339">#personificatio #probatio-testes</span>
-      <span n="25443">#personificatio #probatio-testes</span>
-      <span n="25689">#personificatio #probatio-testes</span>
-      <span n="7284">#probatio-testes</span>
-      <span n="8895">#probatio-testes</span>
-      <span n="13430">#probatio-testes</span>
-      <span n="15128">#probatio-testes</span>
-      <span n="15215">#probatio-testes</span>
-      <span n="15413">#probatio-testes</span>
-      <span n="23751">#probatio-testes</span>
-      <span n="22471">#probatio-testes #anaphora #dicolon</span>
-      <span n="22140">#probatio-testes #exemplum</span>
+      <span>
+        <b>13136</b>: #interrogatio #probatio-testes</span>
+      <span>
+        <b>26336</b>: #personificatio #homoioteleuton #probatio-testes</span>
+      <span>
+        <b>25191</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>25339</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>25443</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>25689</b>: #personificatio #probatio-testes</span>
+      <span>
+        <b>7284</b>: #probatio-testes</span>
+      <span>
+        <b>8895</b>: #probatio-testes</span>
+      <span>
+        <b>13430</b>: #probatio-testes</span>
+      <span>
+        <b>15128</b>: #probatio-testes</span>
+      <span>
+        <b>15215</b>: #probatio-testes</span>
+      <span>
+        <b>15413</b>: #probatio-testes</span>
+      <span>
+        <b>23751</b>: #probatio-testes</span>
+      <span>
+        <b>22471</b>: #probatio-testes #anaphora #dicolon</span>
+      <span>
+        <b>22140</b>: #probatio-testes #exemplum</span>
     </td>
   </tr>
   <tr>
     <td>#asyndeton</td>
     <td>26</td>
     <td>
-      <span n="14506">#anaphora #asyndeton #dicolon #metaphora</span>
-      <span n="14331">#anaphora #bimembre #asyndeton</span>
-      <span n="11159">#anaphora #dicolon #asyndeton</span>
-      <span n="23810">#anaphora #dicolon #asyndeton</span>
-      <span n="12802">#anaphora #dicolon #gradatio #asyndeton</span>
-      <span n="12137">#anaphora #dicolon #parallelismus #asyndeton</span>
-      <span n="8543">#anaphora #gradatio #dicolon #asyndeton</span>
-      <span n="18906">#anaphora #tricolon-crescens #asyndeton</span>
-      <span n="22526">#anaphora #tricolon-crescens #asyndeton</span>
-      <span n="13986">#asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
-      <span n="24864">#asyndeton #coacervatio</span>
-      <span n="10968">#bimembre #anaphora #asyndeton #parallelismus</span>
-      <span n="12255">#bimembre #anaphora #parallelismus #asyndeton</span>
-      <span n="27758">#bimembre #asyndeton #anaphora</span>
-      <span n="27682">#chiasmus #anaphora #asyndeton</span>
-      <span n="20005">#chiasmus #asyndeton #bimembre</span>
-      <span n="12200">#chiasmus #bimembre #asyndeton</span>
-      <span n="24086">#chiasmus #dicolon #anaphora #asyndeton</span>
-      <span n="19293">#chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
-      <span n="11911">#chiasmus #homoioteleuton #dicolon #asyndeton</span>
-      <span n="14401">#coacervatio #asyndeton</span>
-      <span n="21428">#dicolon #asyndeton #polyptoton #parallelismus</span>
-      <span n="19582">#dicolon #polyptoton #asyndeton</span>
-      <span n="19769">#tetracolon #coacervatio #asyndeton</span>
-      <span n="16203">#tricolon-crescens #anaphora #asyndeton</span>
-      <span n="24393">#tricolon-crescens #asyndeton</span>
+      <span>
+        <b>14506</b>: #anaphora #asyndeton #dicolon #metaphora</span>
+      <span>
+        <b>14331</b>: #anaphora #bimembre #asyndeton</span>
+      <span>
+        <b>11159</b>: #anaphora #dicolon #asyndeton</span>
+      <span>
+        <b>23810</b>: #anaphora #dicolon #asyndeton</span>
+      <span>
+        <b>12802</b>: #anaphora #dicolon #gradatio #asyndeton</span>
+      <span>
+        <b>12137</b>: #anaphora #dicolon #parallelismus #asyndeton</span>
+      <span>
+        <b>8543</b>: #anaphora #gradatio #dicolon #asyndeton</span>
+      <span>
+        <b>18906</b>: #anaphora #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>22526</b>: #anaphora #tricolon-crescens #asyndeton</span>
+      <span>
+        <b>13986</b>: #asyndeton #chiasmus #anaphora #dicolon #exclamatio</span>
+      <span>
+        <b>24864</b>: #asyndeton #coacervatio</span>
+      <span>
+        <b>10968</b>: #bimembre #anaphora #asyndeton #parallelismus</span>
+      <span>
+        <b>12255</b>: #bimembre #anaphora #parallelismus #asyndeton</span>
+      <span>
+        <b>27758</b>: #bimembre #asyndeton #anaphora</span>
+      <span>
+        <b>27682</b>: #chiasmus #anaphora #asyndeton</span>
+      <span>
+        <b>20005</b>: #chiasmus #asyndeton #bimembre</span>
+      <span>
+        <b>12200</b>: #chiasmus #bimembre #asyndeton</span>
+      <span>
+        <b>24086</b>: #chiasmus #dicolon #anaphora #asyndeton</span>
+      <span>
+        <b>19293</b>: #chiasmus #dicolon #anaphora #metaphora #asyndeton</span>
+      <span>
+        <b>11911</b>: #chiasmus #homoioteleuton #dicolon #asyndeton</span>
+      <span>
+        <b>14401</b>: #coacervatio #asyndeton</span>
+      <span>
+        <b>21428</b>: #dicolon #asyndeton #polyptoton #parallelismus</span>
+      <span>
+        <b>19582</b>: #dicolon #polyptoton #asyndeton</span>
+      <span>
+        <b>19769</b>: #tetracolon #coacervatio #asyndeton</span>
+      <span>
+        <b>16203</b>: #tricolon-crescens #anaphora #asyndeton</span>
+      <span>
+        <b>24393</b>: #tricolon-crescens #asyndeton</span>
     </td>
   </tr>
   <tr>
     <td>#exemplum</td>
     <td>3</td>
     <td>
-      <span n="9836">#exemplum #auctoritas</span>
-      <span n="21484">#probatio-signum #exemplum</span>
-      <span n="22140">#probatio-testes #exemplum</span>
+      <span>
+        <b>9836</b>: #exemplum #auctoritas</span>
+      <span>
+        <b>21484</b>: #probatio-signum #exemplum</span>
+      <span>
+        <b>22140</b>: #probatio-testes #exemplum</span>
     </td>
   </tr>
   <tr>
     <td>#auctoritas</td>
     <td>3</td>
     <td>
-      <span n="11684">#argumentum #auctoritas</span>
-      <span n="24714">#auctoritas</span>
-      <span n="9836">#exemplum #auctoritas</span>
+      <span>
+        <b>11684</b>: #argumentum #auctoritas</span>
+      <span>
+        <b>24714</b>: #auctoritas</span>
+      <span>
+        <b>9836</b>: #exemplum #auctoritas</span>
     </td>
   </tr>
   <tr>
     <td>#argumentum</td>
     <td>4</td>
     <td>
-      <span n="11684">#argumentum #auctoritas</span>
-      <span n="10263">#argumentum #enthymema</span>
-      <span n="17623">#argumentum #enthymema</span>
-      <span n="32498">#argumentum #enthymema</span>
+      <span>
+        <b>11684</b>: #argumentum #auctoritas</span>
+      <span>
+        <b>10263</b>: #argumentum #enthymema</span>
+      <span>
+        <b>17623</b>: #argumentum #enthymema</span>
+      <span>
+        <b>32498</b>: #argumentum #enthymema</span>
     </td>
   </tr>
   <tr>
     <td>#correctio</td>
     <td>7</td>
     <td>
-      <span n="20644">#comparatio #correctio</span>
-      <span n="10352">#correctio</span>
-      <span n="17155">#correctio</span>
-      <span n="20307">#correctio</span>
-      <span n="26807">#correctio</span>
-      <span n="24585">#correctio #transitio</span>
-      <span n="14328">#tricolon-crescens #correctio</span>
+      <span>
+        <b>20644</b>: #comparatio #correctio</span>
+      <span>
+        <b>10352</b>: #correctio</span>
+      <span>
+        <b>17155</b>: #correctio</span>
+      <span>
+        <b>20307</b>: #correctio</span>
+      <span>
+        <b>26807</b>: #correctio</span>
+      <span>
+        <b>24585</b>: #correctio #transitio</span>
+      <span>
+        <b>14328</b>: #tricolon-crescens #correctio</span>
     </td>
   </tr>
   <tr>
     <td>#probatio-signum</td>
     <td>14</td>
     <td>
-      <span n="14564">#metaphora #probatio-signum</span>
-      <span n="11352">#probatio-signum</span>
-      <span n="13561">#probatio-signum</span>
-      <span n="15986">#probatio-signum</span>
-      <span n="17922">#probatio-signum</span>
-      <span n="18231">#probatio-signum</span>
-      <span n="21391">#probatio-signum</span>
-      <span n="21884">#probatio-signum</span>
-      <span n="22621">#probatio-signum</span>
-      <span n="22789">#probatio-signum</span>
-      <span n="23049">#probatio-signum</span>
-      <span n="12943">#probatio-signum #antithesis</span>
-      <span n="21484">#probatio-signum #exemplum</span>
-      <span n="10787">#probatio-signum #tricolon-crescens</span>
+      <span>
+        <b>14564</b>: #metaphora #probatio-signum</span>
+      <span>
+        <b>11352</b>: #probatio-signum</span>
+      <span>
+        <b>13561</b>: #probatio-signum</span>
+      <span>
+        <b>15986</b>: #probatio-signum</span>
+      <span>
+        <b>17922</b>: #probatio-signum</span>
+      <span>
+        <b>18231</b>: #probatio-signum</span>
+      <span>
+        <b>21391</b>: #probatio-signum</span>
+      <span>
+        <b>21884</b>: #probatio-signum</span>
+      <span>
+        <b>22621</b>: #probatio-signum</span>
+      <span>
+        <b>22789</b>: #probatio-signum</span>
+      <span>
+        <b>23049</b>: #probatio-signum</span>
+      <span>
+        <b>12943</b>: #probatio-signum #antithesis</span>
+      <span>
+        <b>21484</b>: #probatio-signum #exemplum</span>
+      <span>
+        <b>10787</b>: #probatio-signum #tricolon-crescens</span>
     </td>
   </tr>
   <tr>
     <td>#trimembre</td>
     <td>2</td>
     <td>
-      <span n="11079">#trimembre</span>
-      <span n="25984">#trimembre</span>
+      <span>
+        <b>11079</b>: #trimembre</span>
+      <span>
+        <b>25984</b>: #trimembre</span>
     </td>
   </tr>
   <tr>
     <td>#interrogatio</td>
     <td>3</td>
     <td>
-      <span n="16200">#interrogatio</span>
-      <span n="13136">#interrogatio #probatio-testes</span>
-      <span n="13187">#litotes #interrogatio</span>
+      <span>
+        <b>16200</b>: #interrogatio</span>
+      <span>
+        <b>13136</b>: #interrogatio #probatio-testes</span>
+      <span>
+        <b>13187</b>: #litotes #interrogatio</span>
     </td>
   </tr>
   <tr>
     <td>#COACERVATIO</td>
     <td>3</td>
     <td>
-      <span n="24864">#asyndeton #coacervatio</span>
-      <span n="14401">#coacervatio #asyndeton</span>
-      <span n="19769">#tetracolon #coacervatio #asyndeton</span>
+      <span>
+        <b>24864</b>: #asyndeton #coacervatio</span>
+      <span>
+        <b>14401</b>: #coacervatio #asyndeton</span>
+      <span>
+        <b>19769</b>: #tetracolon #coacervatio #asyndeton</span>
     </td>
   </tr>
   <tr>
     <td>#HYPERBOLE</td>
     <td>4</td>
     <td>
-      <span n="14633">#hyperbole</span>
-      <span n="17045">#hyperbole</span>
-      <span n="25734">#hyperbole #deminutiva</span>
-      <span n="19359">#metaphora #hyperbole</span>
+      <span>
+        <b>14633</b>: #hyperbole</span>
+      <span>
+        <b>17045</b>: #hyperbole</span>
+      <span>
+        <b>25734</b>: #hyperbole #deminutiva</span>
+      <span>
+        <b>19359</b>: #metaphora #hyperbole</span>
     </td>
   </tr>
   <tr>
     <td>#hendiadyoin</td>
     <td>1</td>
     <td>
-      <span n="15677">#hendiadyoin</span>
+      <span>
+        <b>15677</b>: #hendiadyoin</span>
     </td>
   </tr>
   <tr>
     <td>#APOSTROPHE</td>
     <td>1</td>
     <td>
-      <span n="16714">#apostrophe</span>
+      <span>
+        <b>16714</b>: #apostrophe</span>
     </td>
   </tr>
   <tr>
     <td>#ANADIPLOSIS</td>
     <td>1</td>
     <td>
-      <span n="16717">#anadiplosis</span>
+      <span>
+        <b>16717</b>: #anadiplosis</span>
     </td>
   </tr>
   <tr>
     <td>#refutatio</td>
     <td>2</td>
     <td>
-      <span n="19356">#refutatio</span>
-      <span n="19579">#refutatio-testes</span>
+      <span>
+        <b>19356</b>: #refutatio</span>
+      <span>
+        <b>19579</b>: #refutatio-testes</span>
     </td>
   </tr>
   <tr>
     <td>#refutatio-testes</td>
     <td>1</td>
     <td>
-      <span n="19579">#refutatio-testes</span>
+      <span>
+        <b>19579</b>: #refutatio-testes</span>
     </td>
   </tr>
   <tr>
     <td>#TETRACOLON</td>
     <td>1</td>
     <td>
-      <span n="19769">#tetracolon #coacervatio #asyndeton</span>
+      <span>
+        <b>19769</b>: #tetracolon #coacervatio #asyndeton</span>
     </td>
   </tr>
   <tr>
     <td>#epistrophe</td>
     <td>2</td>
     <td>
-      <span n="24762">#alliteratio #epistrophe #pleonasmus #bimembre</span>
-      <span n="24782">#dicolon #epistrophe</span>
+      <span>
+        <b>24762</b>: #alliteratio #epistrophe #pleonasmus #bimembre</span>
+      <span>
+        <b>24782</b>: #dicolon #epistrophe</span>
     </td>
   </tr>
   <tr>
     <td>#deminutiva</td>
     <td>1</td>
     <td>
-      <span n="25734">#hyperbole #deminutiva</span>
+      <span>
+        <b>25734</b>: #hyperbole #deminutiva</span>
     </td>
   </tr>
   <tr>
     <td>#METAPHORA-CHRISTIANA</td>
     <td>2</td>
     <td>
-      <span n="27479">#metaphora-christiana</span>
-      <span n="27547">#metaphora-christiana</span>
+      <span>
+        <b>27479</b>: #metaphora-christiana</span>
+      <span>
+        <b>27547</b>: #metaphora-christiana</span>
     </td>
   </tr>
   <tr>
     <td>#paradoxon</td>
     <td>1</td>
     <td>
-      <span n="32202">#antithesis #paradoxon</span>
+      <span>
+        <b>32202</b>: #antithesis #paradoxon</span>
     </td>
   </tr>
   <tr>
     <td>#distinctio</td>
     <td>1</td>
     <td>
-      <span n="32582">#epanalepsis #distinctio</span>
+      <span>
+        <b>32582</b>: #epanalepsis #distinctio</span>
     </td>
   </tr>
 </table>
+
