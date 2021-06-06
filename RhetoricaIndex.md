@@ -2,6 +2,8 @@
 
 Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensis.
 
+Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
+
 <table>
   <thead>
     <tr>
