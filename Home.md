@@ -106,3 +106,7 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 12. co = Rukopisni prijepis 6, Rim, Accademia Nazionale dei Lincei, Biblioteca dell'Accademia dei Lincei e Corsiniana, fondo principale, 583 -- Corsin. 583 (45 C 18), 123v-125v (Kristeller 110)
 
 ## Interpretacija
+
+## Retoričko kazalo
+
+[Index rhetoricus](RhetoricaIndex)
