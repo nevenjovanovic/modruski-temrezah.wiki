@@ -1,8 +1,18 @@
 # Quot sententiae, verba, cola per paragraphos in oratione Nicolai Modrusiensis pro Riario
 
-Quot sunt in paragraphis sententiae, verba, cola rhetorica.
+Quot sunt in paragraphis sententiae, in sententiis autem verba et cola rhetorica.
 
-Nodi in BaseX DB etiam afferuntur.
+Nodi paragraphorum in BaseX DB etiam afferuntur.
+
+*Sententiae* per paragraphum observantur: minime **2** (p1, p3, p11), maxime **15** (p20).
+
+*Verba* per sententiam: minime **15** (p15), maxime **77** (p3).
+
+*Cola* per sententiam: minime **2** (p15, p17, p21), maxime **9** (p3).
+
+Paragraphus **p3** numero sententiarum minimo, maximo autem verborum colorumque per sententiam distinguitur.
+
+Paragraphus **p15** minimo numero verborum colorumque per sententiam notabilis est.
 
 <table>
   <thead>

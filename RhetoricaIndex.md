@@ -4,6 +4,18 @@ Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensi
 
 Numeri nodos in BaseX DB cum annotationibus rhetoricis significant.
 
+## Observationes
+
+**Rarissime (semel)** inveniuntur figurae: merismus, paronomasia, hendiadyoin, apostrophe, anadiplosis, tetracolon, deminutiva, paradoxon, distinctio.
+
+**Rarae et singulae figurae** (numquam in nexu) sunt: merismus, simile, hendiadyoin, apostrophe, anadiplosis.
+
+**Rarae, sed in nexu** sunt figurae: distinctio, paradoxon, deminutiva, epistrophe, tetracolon, coacervatio, trimembre, exemplum, diacope, paronomasia.
+
+**Saepissime** notantur bimembre (111), metaphora (87), anaphora (62). 
+
+## Tabula
+
 <table>
   <thead>
     <tr>
