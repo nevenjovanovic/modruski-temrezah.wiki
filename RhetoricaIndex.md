@@ -4,6 +4,8 @@ Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensi
 
 Numeri nodos in BaseX DB cum annotationibus rhetoricis significant.
 
+Figurae sunt **59**. Notata sunt cola **565**.
+
 ## Observationes
 
 **Rarissime (semel)** inveniuntur figurae: merismus, paronomasia, hendiadyoin, apostrophe, anadiplosis, tetracolon, deminutiva, paradoxon, distinctio.
