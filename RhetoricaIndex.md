@@ -14,6 +14,8 @@ Figurae sunt **59**. Notata sunt cola **565**.
 
 **Rarae, sed in nexu** sunt figurae: distinctio, paradoxon, deminutiva, epistrophe, tetracolon, coacervatio, trimembre, exemplum, diacope, paronomasia.
 
+**Numquam singulae** inveniuntur figurae: anaphora, parallelismus, synecdocha-specie-genus, paronomasia, homoioteleuton, abstractum, diacope, gradatio, asyndeton, exemplum, argumentum, coacervatio, tetracolon, epistrophe, deminutiva, paradoxon, distinctio.
+
 **Saepissime** notantur bimembre (111), metaphora (87), anaphora (62). 
 
 ## Tabula
