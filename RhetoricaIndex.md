@@ -2,18 +2,20 @@
 
 Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensis.
 
-Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
+Numeri nodos in BaseX DB cum annotationibus rhetoricis significant.
 
 <table>
   <thead>
     <tr>
       <td>Figura</td>
+      <td>Quot singuli</td>
       <td>Quot</td>
       <td>Ubi et quibus complexionibus</td>
     </tr>
   </thead>
   <tr>
     <td>#MERISMUS</td>
+    <td>1</td>
     <td>1</td>
     <td>
       <span>
@@ -22,6 +24,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#ANTITHESIS</td>
+    <td>6</td>
     <td>13</td>
     <td>
       <span>
@@ -54,6 +57,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#litotes</td>
+    <td>13</td>
     <td>19</td>
     <td>
       <span>
@@ -98,6 +102,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#bimembre</td>
+    <td>41</td>
     <td>111</td>
     <td>
       <span>
@@ -326,6 +331,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#comparatio</td>
+    <td>43</td>
     <td>45</td>
     <td>
       <span>
@@ -422,6 +428,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#hyperbaton</td>
+    <td>41</td>
     <td>53</td>
     <td>
       <span>
@@ -534,6 +541,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#ANAPHORA</td>
+    <td>0</td>
     <td>62</td>
     <td>
       <span>
@@ -664,6 +672,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#PARALLELISMUS</td>
+    <td>0</td>
     <td>25</td>
     <td>
       <span>
@@ -720,6 +729,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#synecdocha</td>
+    <td>4</td>
     <td>14</td>
     <td>
       <span>
@@ -754,6 +764,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#synecdocha-specie-genus</td>
+    <td>0</td>
     <td>8</td>
     <td>
       <span>
@@ -776,6 +787,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#sonus</td>
+    <td>3</td>
     <td>7</td>
     <td>
       <span>
@@ -796,6 +808,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#PARONOMASIA</td>
+    <td>0</td>
     <td>1</td>
     <td>
       <span>
@@ -804,6 +817,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#POLYPTOTON</td>
+    <td>1</td>
     <td>8</td>
     <td>
       <span>
@@ -826,6 +840,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#anastrophe</td>
+    <td>16</td>
     <td>19</td>
     <td>
       <span>
@@ -870,6 +885,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#dicolon</td>
+    <td>9</td>
     <td>51</td>
     <td>
       <span>
@@ -978,6 +994,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#homoioteleuton</td>
+    <td>0</td>
     <td>13</td>
     <td>
       <span>
@@ -1010,6 +1027,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#METONYMIA</td>
+    <td>5</td>
     <td>12</td>
     <td>
       <span>
@@ -1040,6 +1058,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#ALLITERATIO</td>
+    <td>49</td>
     <td>52</td>
     <td>
       <span>
@@ -1150,6 +1169,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#METAPHORA</td>
+    <td>59</td>
     <td>87</td>
     <td>
       <span>
@@ -1330,6 +1350,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#poetice</td>
+    <td>5</td>
     <td>14</td>
     <td>
       <span>
@@ -1364,6 +1385,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#abstractum</td>
+    <td>0</td>
     <td>9</td>
     <td>
       <span>
@@ -1388,6 +1410,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#chiasmus</td>
+    <td>8</td>
     <td>31</td>
     <td>
       <span>
@@ -1456,6 +1479,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#EXCLAMATIO</td>
+    <td>1</td>
     <td>3</td>
     <td>
       <span>
@@ -1468,6 +1492,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#personificatio</td>
+    <td>3</td>
     <td>12</td>
     <td>
       <span>
@@ -1498,6 +1523,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#SYNONYMIA</td>
+    <td>2</td>
     <td>28</td>
     <td>
       <span>
@@ -1560,6 +1586,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#epanalepsis</td>
+    <td>1</td>
     <td>5</td>
     <td>
       <span>
@@ -1576,6 +1603,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#DIACOPE</td>
+    <td>0</td>
     <td>2</td>
     <td>
       <span>
@@ -1586,6 +1614,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#pleonasmus</td>
+    <td>3</td>
     <td>12</td>
     <td>
       <span>
@@ -1616,6 +1645,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#aversio</td>
+    <td>2</td>
     <td>3</td>
     <td>
       <span>
@@ -1628,6 +1658,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#parenthesis</td>
+    <td>9</td>
     <td>12</td>
     <td>
       <span>
@@ -1658,6 +1689,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#praeteritio</td>
+    <td>1</td>
     <td>3</td>
     <td>
       <span>
@@ -1670,6 +1702,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#enthymema</td>
+    <td>2</td>
     <td>6</td>
     <td>
       <span>
@@ -1688,6 +1721,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#transitio</td>
+    <td>1</td>
     <td>2</td>
     <td>
       <span>
@@ -1698,6 +1732,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#TRICOLON-CRESCENS</td>
+    <td>2</td>
     <td>12</td>
     <td>
       <span>
@@ -1728,6 +1763,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#GRADATIO</td>
+    <td>0</td>
     <td>6</td>
     <td>
       <span>
@@ -1746,6 +1782,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#percursio</td>
+    <td>1</td>
     <td>2</td>
     <td>
       <span>
@@ -1757,6 +1794,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   <tr>
     <td>#SIMILE</td>
     <td>2</td>
+    <td>2</td>
     <td>
       <span>
         <b>6962</b>: #simile</span>
@@ -1766,6 +1804,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#probatio-testes</td>
+    <td>7</td>
     <td>15</td>
     <td>
       <span>
@@ -1802,6 +1841,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#asyndeton</td>
+    <td>0</td>
     <td>26</td>
     <td>
       <span>
@@ -1860,6 +1900,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#exemplum</td>
+    <td>0</td>
     <td>3</td>
     <td>
       <span>
@@ -1872,6 +1913,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#auctoritas</td>
+    <td>1</td>
     <td>3</td>
     <td>
       <span>
@@ -1884,6 +1926,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#argumentum</td>
+    <td>0</td>
     <td>4</td>
     <td>
       <span>
@@ -1898,6 +1941,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#correctio</td>
+    <td>4</td>
     <td>7</td>
     <td>
       <span>
@@ -1918,6 +1962,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#probatio-signum</td>
+    <td>10</td>
     <td>14</td>
     <td>
       <span>
@@ -1953,6 +1998,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   <tr>
     <td>#trimembre</td>
     <td>2</td>
+    <td>2</td>
     <td>
       <span>
         <b>11079</b>: #trimembre</span>
@@ -1962,6 +2008,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#interrogatio</td>
+    <td>1</td>
     <td>3</td>
     <td>
       <span>
@@ -1974,6 +2021,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#COACERVATIO</td>
+    <td>0</td>
     <td>3</td>
     <td>
       <span>
@@ -1986,6 +2034,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#HYPERBOLE</td>
+    <td>2</td>
     <td>4</td>
     <td>
       <span>
@@ -2001,6 +2050,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   <tr>
     <td>#hendiadyoin</td>
     <td>1</td>
+    <td>1</td>
     <td>
       <span>
         <b>15677</b>: #hendiadyoin</span>
@@ -2008,6 +2058,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#APOSTROPHE</td>
+    <td>1</td>
     <td>1</td>
     <td>
       <span>
@@ -2017,6 +2068,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   <tr>
     <td>#ANADIPLOSIS</td>
     <td>1</td>
+    <td>1</td>
     <td>
       <span>
         <b>16717</b>: #anadiplosis</span>
@@ -2024,6 +2076,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#refutatio</td>
+    <td>1</td>
     <td>2</td>
     <td>
       <span>
@@ -2035,6 +2088,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   <tr>
     <td>#refutatio-testes</td>
     <td>1</td>
+    <td>1</td>
     <td>
       <span>
         <b>19579</b>: #refutatio-testes</span>
@@ -2042,6 +2096,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#TETRACOLON</td>
+    <td>0</td>
     <td>1</td>
     <td>
       <span>
@@ -2050,6 +2105,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#epistrophe</td>
+    <td>0</td>
     <td>2</td>
     <td>
       <span>
@@ -2060,6 +2116,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#deminutiva</td>
+    <td>0</td>
     <td>1</td>
     <td>
       <span>
@@ -2068,6 +2125,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#METAPHORA-CHRISTIANA</td>
+    <td>2</td>
     <td>2</td>
     <td>
       <span>
@@ -2078,6 +2136,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#paradoxon</td>
+    <td>0</td>
     <td>1</td>
     <td>
       <span>
@@ -2086,6 +2145,7 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
   </tr>
   <tr>
     <td>#distinctio</td>
+    <td>0</td>
     <td>1</td>
     <td>
       <span>
@@ -2093,4 +2153,3 @@ Numeri nodum in BaseX DB cum annotationibus rhetoricis significant.
     </td>
   </tr>
 </table>
-
