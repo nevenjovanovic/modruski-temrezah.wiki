@@ -107,6 +107,10 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 
 ## Interpretacija
 
+## Broj rečenica, riječi, retoričkih članaka po odlomku
+
+[Quot per paragraphos](QuotPerParagraphos)
+
 ## Retoričko kazalo
 
 [Index rhetoricus](RhetoricaIndex)
