@@ -111,6 +111,10 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 
 [Quot per paragraphos](QuotPerParagraphos)
 
-## Retoričko kazalo
+## Retorička kazala
 
 [Index rhetoricus](RhetoricaIndex)
+
+[Index complexionum rhetoricarum](RhetoricaComplexiones)
+
+[Index filiorum (children) figurarum](RhetoricaFilii)

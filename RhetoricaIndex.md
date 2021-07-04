@@ -1,4 +1,4 @@
-# Index rhetoricus in orationem Nicolai Modrusiensis pro Riario
+# Index rhetoricus orationis Nicolai Modrusiensis pro Riario
 
 Quibus figuris rhetoricis, quot, ubi, quibus complexionibus usus sit Modrusiensis.
 
