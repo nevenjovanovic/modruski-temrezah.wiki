@@ -21,12 +21,12 @@
 8. Tekst u tiskanom izdanju 4, Padova, [Matthaeus Cerdonis](http://www.treccani.it/enciclopedia/matteo-cerdonis_(Dizionario-Biografico)/), 30 Aug. 1482: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat5.cerdonis.xml](https://github.com/nevenjovanovic/modruski-temrezah/raw/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat5.ed-cerdonis.xml); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn/resolver.pl?urn=urn:nbn:de:bvb:12-bsb00067886-4)
 9. Tekst u tiskanom izdanju 5, Rim, [S. Plannck](http://www.treccani.it/enciclopedia/stephan-plannck_(Dizionario-Biografico)), 1482 (djelovao 1481-1487): [nikolamodr01.croala1394919.croala-lat3.plannck.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat3.ed-plannck.xml); [digitalni faksimil na archive.org](https://archive.org/details/OEXV740_P26); [faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063782-7)
 10. Tekst u tiskanom izdanju 6, Rim, Bartholomaeus Guldinbeck, (djelovao 1484-88): [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat6.guldinbeck.xml](https://github.com/nevenjovanovic/modruski-temrezah/raw/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat6.ed-guldinbeck.xml); [digitalni faksimil u izdanju Bayerische Staatsbibliothek](http://nbn-resolving.de/urn:nbn:de:bvb:12-bsb00063784-8)
-11. Tekst u rukopisnom prijepisu 1 Vat. lat. 8750: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.msvatlat8750.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.ms-vatlat8750.xml)
-11. Tekst u rukopisnom prijepisu 2 CLM 461: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.clm461.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.ms-clm461.xml)
-11. Tekst u rukopisnom prijepisu 3 Palermo, Biblioteca centrale della Regione siciliana, I.B.6. - cc. 32r-54r: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.palermoms1b6.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.ms-palermo1b6.xml)
+11. Tekst u rukopisnom prijepisu 1 Vat. lat. 8750: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.msvatlat8750.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat9.ms-vatlat8750.xml); [digitalni faksimil u izdanju Biblioteca Vaticana (ff. 205r-212v)](https://digi.vatlib.it/view/MSS_Vat.lat.5890)
+11. Tekst u rukopisnom prijepisu 2 CLM 461: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.clm461.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat10.ms-clm461.xml); [digitalni faksimil u izdanju Bayerische Staatsbibliothek (ff. 129r-138r): urn:nbn:de:bvb:12-bsb00124265-8](https://mdz-nbn-resolving.de/urn:nbn:de:bvb:12-bsb00124265-8)
+11. Tekst u rukopisnom prijepisu 3 Palermo, Biblioteca centrale della Regione siciliana, I.B.6. - ff. 32r-54r: [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.palermoms1b6.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat11.ms-palermo1b6.xml)
 12. Tekst u rukopisnom prijepisu 4 Olomouc, Vědecká knihovna v Olomouci [Textus varii; Historia Bohemica sign. M I 159](http://dig.vkol.cz/dig/mi159/popis.htm) (digitalni faksimil, Modruški [170r-174v](http://dig.vkol.cz/dig/mi159/0170r.htm)): [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat12.ms-olomoucmi159.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat12.ms-olomoucmi159.xml)
-13. Tekst u rukopisnom prijepisu 5 Venecija, Marc. Lat. cl. XIII, 180 (4667) (Kristeller 247-248): [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat13.ms-marclat4667.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat13.ms-marclat4667.xml)
-14. Tekst u rukopisnom prijepisu 6 Rim, Accademia Nazionale dei Lincei, Biblioteca dell'Accademia dei Lincei e Corsiniana, fondo principale, 583 -- Corsin. 583 (45 C 18), 123v-125v (Kristeller 110): **faksimil nabavljen**
+13. Tekst u rukopisnom prijepisu 5 Venecija, Marc. Lat. cl. XIII, 180 (4667), ff. 9r-19v (Kristeller 247-248): [nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat13.ms-marclat4667.xml](https://github.com/nevenjovanovic/modruski-temrezah/blob/master/data/nikolamodr01/croala1394919/nikolamodr01.croala1394919.croala-lat13.ms-marclat4667.xml)
+14. Tekst u rukopisnom prijepisu 6 Rim, Accademia Nazionale dei Lincei, Biblioteca dell'Accademia dei Lincei e Corsiniana, fondo principale, 583 -- Corsin. 583 (45 C 18), 117r-123r (Kristeller 110): []()
 15. Hrvatski prijevod
 
 ### Komentari uz Govor za Pietra Riarija
@@ -110,6 +110,12 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 ## Broj rečenica, riječi, retoričkih članaka po odlomku
 
 [Quot per paragraphos](QuotPerParagraphos)
+
+## Kazalo različitih čitanja / Index lectionum variantium
+
+[Index lectionum variantium](https://croala.ffzg.unizg.hr/basex/nm-lectiones/index-lectionum), CroALa BaseX server.
+
+[Index lectionum variantium staticus](IndexLectionum), in hoc wiki.
 
 ## Retorička kazala
 
