@@ -111,6 +111,10 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 
 [Quot per paragraphos](QuotPerParagraphos)
 
+## Kazalo CTS URN adresa / Index inscriptionum CTS URN
+
+[Index documentorum in editione](https://croala.ffzg.unizg.hr/basex/modr-ed-list-doc) (nexus ostendent indiculos inscriptionum CTS URN in singulis documentis)
+
 ## Kazalo različitih čitanja / Index lectionum variantium
 
 [Index lectionum variantium](https://croala.ffzg.unizg.hr/basex/nm-lectiones/index-lectionum), CroALa BaseX server.
@@ -124,3 +128,7 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 [Index complexionum rhetoricarum](RhetoricaComplexiones)
 
 [Index filiorum (children) figurarum](RhetoricaFilii)
+
+## Stilistička analiza / Index stilisticus
+
+[Index stilisticus](https://croala.ffzg.unizg.hr/basex/nm-stil/index-stilisticus) (CroALa BaseX). Functio XQuery `modruski:index-stilisticus()` in [modruski.xqm](scripts/web/repo/modruski.xqm). Paginam scripsit programma RESTXQ [modruski-tabula-stil.xq](scripts/web/webapp/restxq/modruski-tabula-stil.xq).
