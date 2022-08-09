@@ -131,4 +131,4 @@ Njima označavamo sljedeće slagarske i prepisivačke izmjene:
 
 ## Stilistička analiza / Index stilisticus
 
-[Index stilisticus](https://croala.ffzg.unizg.hr/basex/nm-stil/index-stilisticus) (CroALa BaseX). Functio XQuery `modruski:index-stilisticus()` in [modruski.xqm](scripts/web/repo/modruski.xqm). Paginam scripsit programma RESTXQ [modruski-tabula-stil.xq](scripts/web/webapp/restxq/modruski-tabula-stil.xq).
+[Index stilisticus](https://croala.ffzg.unizg.hr/basex/nm-stil/index-stilisticus) (CroALa BaseX). Functio XQuery `modruski:index-stilisticus()` in [modruski.xqm](https://github.com/nevenjovanovic/modruski-temrezah/tree/master/scripts/web/repo/modruski.xqm). Paginam scripsit programma RESTXQ [modruski-tabula-stil.xq](https://github.com/nevenjovanovic/modruski-temrezah/tree/master/scripts/web/webapp/restxq/modruski-tabula-stil.xq).
